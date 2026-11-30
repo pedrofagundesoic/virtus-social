@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-11-28",
-  "lastSlug": "2026-11-28-resultado-trimestre",
-  "startedAt": "2026-11-28T23:57:59.342Z",
+  "lastRunDate": "2026-11-29",
+  "lastSlug": "2026-11-29-contexto-macro",
+  "startedAt": "2026-11-30T00:43:07.928Z",
   "attempts": 0,
-  "attemptsDate": "2026-11-28"
+  "attemptsDate": "2026-11-29"
  },
  "social_post_log": {
   "2026-09-25-provaveis-pagadores": {
@@ -575,6 +575,15 @@
    "count": 1,
    "fb": "1337364702788353_122139023907469153",
    "ig": "18032568977692099"
+  },
+  "2026-11-29-contexto-macro": {
+   "date": "2026-11-29",
+   "at": "2026-11-30T00:42:55.155Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-11-29-contexto-macro.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122139301425469153",
+   "ig": "18288856009293531"
   }
  }
 }
