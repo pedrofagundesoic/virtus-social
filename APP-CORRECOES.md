@@ -63,7 +63,9 @@ O CSV de lançamentos da conta de testes tem quatro registros de maio de 2026 qu
 - Bloquear venda acima da quantidade em carteira, ou pedir confirmação.
 - Restringir o tipo de provento à classe do ativo (FII: rendimento e amortização).
 
-**Para o dono:** esses quatro lançamentos parecem testes antigos. Se quiser, apague-os para deixar a conta de amostra limpa.
+**Limpeza (30/11, a pedido do dono):** os quatro lançamentos foram apagados. A conta voltou a ter só as 15 compras originais. Em 2026 os aportes ficaram em R$ 0,00 e o resultado em +R$ 5.882,56 (+8,96%), exatamente o valor que sai das cotações reais (Yahoo) mais os proventos.
+
+**Achado ao apagar:** os lançamentos de BBDC3 e ITUB4 não aparecem em nenhuma tela, nem no site nem no app, porque a posição desses ativos é zero ou negativa. O ativo some da Carteira e não há lista de posições encerradas. Para apagar, foi preciso fazer uma compra temporária de 1 ação (BBDC3) e de 4 ações (ITUB4), apagar os lançamentos e depois a compra temporária. **Sugestão:** uma seção "Posições encerradas" na Carteira, ou uma lista de todos os lançamentos em Conta, com editar e excluir.
 
 ### ⚪ 1.14 Pequenos pontos (novo, 30/11)
 
