@@ -2,9 +2,9 @@
 
 Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 e 13/10/2026; o texto completo de cada uma está no histórico do git).
 
-**Última verificação:** 16/11/2026.
+**Última verificação:** 30/11/2026.
 - **Web:** desktop 1440×900 e celular 390×844.
-- **Android:** **v1.5.4** (Galaxy S25).
+- **Android:** **v1.5.5** (Galaxy S25).
 - **Conta de testes:** 15 ativos em 4 corretoras, compras de 2022–2023.
 - **Fontes de conferência:** Yahoo Finance, Banco Central (séries 432, 433, 4389 e 13522), notícias do balanço 3T26 da Petrobras, resolvedores de DNS públicos e texto consolidado da Resolução CVM 20.
 
@@ -17,44 +17,61 @@ Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 
 
 ## 1. Em aberto
 
-### 🟡 1.1 Resultado do trimestre: holding com "Receita R$ 0" e variação de lucro "0,0%" (novo, 16/11)
+### 🔴 1.11 Moeda base em Dólar ou Euro só troca o símbolo (novo, 30/11)
 
-**Onde:** página do ativo, card "Resultado do trimestre".
+**Onde:** Android, Conta → Moeda base.
 
-**O que aparece em BBSE3 (3T26):**
-- "Receita R$ 0". BB Seguridade é holding e não informa receita no formato das demais empresas.
-- "Lucro 0,0% vs 3T25", o que é improvável.
+**O que acontece:** com Dólar (US$), o patrimônio de R$ 66.402,10 passa a aparecer como **$66,402.10**, o mesmo número, sem converter. Pela PTAX de 30/11 (5,5501), seriam cerca de US$ 11.964. O resultado (+$29,046.65) e a rentabilidade de 12 meses ($7,135.58) também não são convertidos. Além disso, o valor usa ponto decimal ("66,402.10") enquanto os percentuais continuam com vírgula ("+47,22%").
 
 **Sugestão:**
-- Esconder a linha quando o valor vier zerado, ou mostrar "não se aplica".
-- Conferir o cálculo da variação de lucro.
+- Converter pela PTAX do dia (série 1 do BCB, a mesma já usada na comparação com o dólar).
+- Para o resultado, converter cada data pela cotação daquela data.
+- Manter o formato brasileiro nos números ("US$ 11.964,00").
+- Enquanto a conversão não existir, esconder a opção.
 
-**Conferência em PETR4 3T26 (balanço de 10/11):**
-- Receita R$ 169,4 bi e lucro R$ 39,8 bi batem com o divulgado.
-- Duas diferenças:
-  - **Variação do lucro:** o app mostra +21,1%; a imprensa traz +21,5%. Provavelmente usam bases diferentes, como lucro atribuível aos acionistas versus lucro total.
-  - **EBITDA:** o app mostra R$ 82,5 bi; a companhia divulga EBITDA ajustado de R$ 85,8 bi.
-- **Sugestão:** dizer na tela qual medida é usada ("EBITDA", não ajustado) e a fonte da base de comparação.
+A configuração foi testada e voltou para Real logo em seguida.
 
-### 🟡 1.6 "Por instituição": Android e site usam bases diferentes (novo, 16/11)
+### 🟡 1.12 Comparação com o dólar no período "Mês" usa a base errada (novo, 30/11)
 
-O Android calcula pelo valor de mercado: XP 36,9%, R$ 24.058,90. O site calcula pelo valor aplicado: XP 38,1%, R$ 23.440,00. Com a mesma conta, o usuário vê dois números. O card "Instituições" das Análises no site também mostra 38,1%.
+**Onde:** Android, Análises → Rentabilidade → Mês → Comparação.
 
-**Sugestão:** usar a mesma base nas duas plataformas, de preferência o valor de mercado, como já faz o gráfico "Por classe de ativo", e escrever a base na legenda.
+**O que aparece:** USD/BRL +1,03% em novembro.
 
-### 🟡 1.7 Assistente do Android: resposta diz que não há custo de aquisição (novo, 16/11)
+**Conferido no BCB (PTAX, série 1):** de 30/10 (5,4212) a 30/11 (5,5501) a alta foi de **+2,38%**. O +1,03% sai de 03/11 (5,4935), o primeiro dia útil de novembro: o app usa como base o primeiro dia do mês em vez do fechamento do mês anterior. No período "Ano" a base está certa (31/12/2025 → +0,87%).
 
-Pergunta testada: "como está minha carteira?".
-- **Pontos certos:** recusou recomendar compra ou venda e deu o aviso correto. Os YoC citados batem com o app: PETR4 11,78% e BBSE3 16,45%.
-- **Erro:** afirmou que "o custo de aquisição e o resultado de cada ativo individualmente não estão na carteira cadastrada". O preço médio existe em cada ativo.
+Os demais índices do mês conferem:
+- CDI +0,92%
+- Selic +0,97%
+- IPCA de outubro +0,14%
+- Ibovespa +6,21%
+- S&P 500 −3,10%
 
-**Sugestão:**
-- Incluir no contexto enviado ao assistente o preço médio e o resultado por ativo.
-- Revisar com o responsável de conformidade o texto e os limites do assistente. Ele responde sobre a carteira de cada pessoa, o que fica perto de recomendação personalizada.
+**Sugestão:** usar o fechamento do último dia útil antes do período, como já acontece com o Ibovespa.
 
-### 🟡 1.2 Nota VRE: app mostra 1 ponto a menos que o site (12/11; site conferido em 16/11)
+### 🟡 1.13 Lançamentos absurdos são aceitos sem aviso (novo, 30/11)
 
-Titãs da Renda, mesma hora: PSSA3 **79** no site e **78** no app; CPFE3 70 × 69; SAPR11 85 × 84; PETR4 58 × 57; KLBN11 52 × 51. Os pilares também (BBDC4: Qual. 45 × 44, Valor 54 × 53). Parece arredondamento diferente (um arredonda, o outro trunca). Em 16/11 o site mostra PSSA3 79, CPFE3 70 e SAPR11 85; o app ainda não foi reconferido. **Sugestão:** usar a mesma regra nas duas plataformas.
+O CSV de lançamentos da conta de testes tem quatro registros de maio de 2026 que o app aceitou sem nenhum alerta:
+- **Venda de BBDC3 a R$ 600,00** (36 ações = R$ 21.598,15). O fechamento do dia (19/05) foi R$ 15,13, ou seja, 40 vezes acima.
+- **Compra de BBDC3 a R$ 21,98** no mesmo dia, 45% acima da cotação.
+- **Venda de 3 ITUB4** sem nenhuma compra anterior.
+- **"JCP" em HGLG11**, que é fundo imobiliário e não paga JCP.
+
+**Efeito:** em Análises → Ano, os "Aportes" de 2026 aparecem como −R$ 20.965,82. O app trata a venda fictícia como retirada de dinheiro, sem ganho, e a rentabilidade fica coerente. Mesmo assim, o número confunde qualquer leitura do ano.
+
+**Sugestão (retoma o item #5 de 24/09):**
+- Avisar quando o preço digitado se afasta mais de 20% do fechamento do dia.
+- Bloquear venda acima da quantidade em carteira, ou pedir confirmação.
+- Restringir o tipo de provento à classe do ativo (FII: rendimento e amortização).
+
+**Para o dono:** esses quatro lançamentos parecem testes antigos. Se quiser, apague-os para deixar a conta de amostra limpa.
+
+### ⚪ 1.14 Pequenos pontos (novo, 30/11)
+
+- **Distribuição por setor (Android):** "Finance" e "Utilities" aparecem em inglês, e "Finance" (13,1%) fica separado de "Serviços Financeiros" (11,5%). **Sugestão:** traduzir e unificar a classificação.
+- **Projeção 12 meses (Android):** o texto diz "Estimativa nov/26–out/27", mas em 30/11 novembro já terminou e entra no "Recebido últimos 12M" (dez/25–nov/26). **Sugestão:** a projeção começar em dez/26.
+  - O balão que aparece ao tocar na barra (por exemplo "12 · R$ 1.139,06") poderia dizer "dez/26".
+  - Opcional: a inicial do mês embaixo de cada barra, para quem só passa o olho.
+- **Datas na lista de proventos (Android):** "26 de Nov., 2026". **Sugestão:** "26 de nov. de 2026" ou "26/11/2026".
 
 ### 🟡 1.3 Titãs da Renda: pontos a completar (12/11; atualizado 16/11)
 
@@ -88,14 +105,6 @@ Doc 1:
 
 Doc 2:
 - **#10:** data cortada em "Pagamentos recentes" no celular.
-
-### ⚪ 1.10 Pequenos pontos (novo, 16/11)
-
-- **"Alertas de concentração":** "Classe · Ações Brasil = 71,6% do patrimônio" aparece em vermelho, sem dizer o limite usado. **Sugestão:** "acima de X% em uma só classe" e um link para explicar.
-- **Próximos pagamentos:** em 16/11, os pagamentos do próprio dia seguem na lista de próximos e também já contam como recebidos. É só exibição; o total não está duplicado. **Sugestão:** tirar da lista a partir da data de pagamento, ou marcar "hoje".
-- **Tipo de provento:** a lista "Proventos recebidos" de PETR4 no site mostra um "Rendimento" de R$ 4,08 em 22/06/2026. Ação não paga rendimento (isso é de FII). Conferir se é lançamento da conta de testes ou classificação errada da fonte.
-
----
 
 ## 2. Função Premium: **Movimentação da diretoria** (insiders)
 
@@ -282,6 +291,13 @@ Esses números saem da API como ela respondeu em 28/10/2026 e podem mudar com re
 
 | Item | Resolvido em | Como ficou |
 |---|---|---|
+| Resultado do trimestre em holdings (BBSE3) | 30/11 | Receita "não se aplica", com nota explicativa; EBITDA e lucro definidos na tela |
+| Variação do lucro de PETR4 3T26 | 30/11 | +21,5%, igual ao divulgado |
+| Nota VRE diferente entre app e site | 30/11 | PSSA3 79, CPFE3 70, SAPR11 85 nos dois |
+| "Por instituição" com bases diferentes | 30/11 | App e site pelo valor de mercado (XP 37,7%) |
+| Assistente dizia não ter o custo de aquisição | 30/11 | Responde com preço médio e resultado (PETR4: R$ 5.060,00 → +65,34%) |
+| Alerta de concentração sem referência | 30/11 | "acima da referência de 50% em uma só classe" |
+| "Rendimento" em PETR4 | 30/11 | Rotulado "atualização monetária do provento" |
 | Site e app fora do ar no Wi-Fi da Vero (DNS de `up.railway.app`) | 16/11 | Domínio no Cloudflare; `www` resolve em todas as redes testadas |
 | "Melhores Pagadoras" | 16/11 | Renomeado para "Ranking de Proventos" |
 | Titãs: nota de hoje × composição do rebalanceamento | 16/11 | "Nota VRE e pilares calculados no rebalanceamento de 01/10/2026" |

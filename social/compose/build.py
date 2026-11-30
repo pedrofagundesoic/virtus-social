@@ -10,8 +10,8 @@ image no queue.json é relativa ao manifesto (GitHub Pages em subpasta); filtro 
 Famílias:  app  = cartão + screenshots reais em moldura. variant: phone | phones2 | phone-web | tablet | web
            life = foto de pessoa real + aparelho sobreposto. device: phone | browser | tablet
                   | inphoto (print real já encaixado na tela da própria foto por photo-screen.py)
-Chaves do post: slug, family, variant/device, platform (iphone|android|web), shots[], photo, focal, kicker,
-                headline (<em> permitido, ≤ 2 linhas), sub, caption, date | evergreen:true, photo_h (inphoto: altura px da foto no topo), fine (letra miúda própria),
+Chaves do post: slug, family, variant/device (app: phone|phones2|web|phone-web|tablet|card), platform (iphone|android|web), shots[], photo, focal, kicker,
+                headline (<em> permitido, ≤ 2 linhas), sub, caption, date | evergreen:true, photo_h (inphoto: altura px da foto no topo), fine (letra miúda própria), big (letras ~10% maiores),
                 fade, crop, shot_h, offset, url, text_top (life)
 Rodar:  py -3.12 build.py            py -3.12 build.py --queue      py -3.12 build.py --prune
 """
@@ -109,16 +109,25 @@ APP_CSS = BASE_CSS + themed('''
 .fine{position:absolute;top:1244px;left:0;right:0;text-align:center;font-size:17px;color:rgba(243,238,228,.5)}
 ''')
 
+# big: true = letras ~10% maiores (pedido do dono em 30/11; vale para os posts novos)
+BIG_APP = '.headline{font-size:74px}.sub{font-size:30px;left:90px;right:90px}.foot{font-size:29.5px}.fine{font-size:19px}.pill{font-size:21.5px}'
+BIG_LIFE = '.kicker{font-size:18.5px}.headline{font-size:64px}.sub{font-size:28px}.foot{font-size:25.5px;width:700px}.fine{font-size:17.5px}.pill{font-size:17.5px}'
+
 def render_app(p):
     v = p.get('variant', 'phone'); url = p.get('url', B['web_url']); isl = p.get('platform') != 'android'
     if v == 'phone':      hero = phone(scr(p['shots'][0]), 470, 305, 30, island=isl)
     elif v == 'phones2':  hero = phone(scr(p['shots'][0]), 400, 110, 60, 'transform:rotate(-4deg)', isl) + phone(scr(p['shots'][1]), 400, 570, 20, 'transform:rotate(4deg)', isl)
     elif v == 'phone-web':hero = browser(scr_path(p['shots'][1]), 770, 250, 30, url, p.get('shot_h', 430), img_w=770, offset_y=p.get('offset', 0)) + phone(scr(p['shots'][0]), 286, 62, 46)
     elif v == 'tablet':   hero = tablet(scr(p['shots'][0]), 900, 90, 40, crop=p.get('crop'))
+    elif v == 'card':     # print real do app como cartão grande, sem moldura (para recortes largos e baixos; 30/11)
+        from PIL import Image as _I
+        w, h = _I.open(scr_path(p['shots'][0])).size; s = min(920 / w, 620 / h); W, H = round(w * s), round(h * s)
+        hero = (f'<div style="position:absolute;left:{(1080 - W) // 2}px;top:{40 + (640 - H) // 2}px;width:{W}px;height:{H}px;border-radius:30px;overflow:hidden;'
+                f'box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px rgba(227,191,130,.45)"><img src="{scr(p["shots"][0])}" style="width:100%;height:100%;display:block"></div>')
     elif v == 'web':      hero = browser(scr_path(p['shots'][0]), 960, 60, 30, url, p.get('shot_h', 600), img_w=960, offset_y=p.get('offset', 0))
     else: raise SystemExit(f'unknown variant {v}')
     css = APP_CSS.replace('__FADE__', str(p.get('fade', 72)))
-    return f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{css}</style></head><body><div class="stage">
+    return f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{css}{BIG_APP if p.get("big") else ""}</style></head><body><div class="stage">
 <div class="top">{lockup()}</div>
 <div class="headline">{p['headline']}</div>
 <div class="sub">{p['sub']}</div>
@@ -176,7 +185,7 @@ def render_life(p):
                 '.tcard{position:absolute;left:56px;right:56px;top:__CT__px;border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 2px rgba(227,191,130,.55)}.tcard img{width:100%;display:block;border-radius:20px}'
                 '.tmark{position:absolute;top:-8px;bottom:-8px;border:4px solid #E3BF82;border-radius:12px;box-shadow:0 0 26px rgba(227,191,130,.8)}'
                 '.tmark i{position:absolute;bottom:100%;left:50%;transform:translate(-50%,-8px);font:700 21px Inter;color:#0B0F0D;background:#E3BF82;padding:5px 13px;border-radius:999px;white-space:nowrap}').replace('__CT__', str(p.get('card_top', 770)))
-    return f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{css}</style></head><body><div class="stage">
+    return f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{css}{BIG_LIFE if p.get("big") else ""}</style></head><body><div class="stage">
 <div class="bg"><img src="{photo(p['photo'])}" style="object-position:{p.get('focal', 'center')};transform:translateY({p.get('photo_y', 0)}px)"></div><div class="shade"></div>
 <div class="top">{lockup()}</div>
 {pills(p.get('platform', 'iphone'))}

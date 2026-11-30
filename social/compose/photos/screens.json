@@ -694,7 +694,8 @@
    0,
    2563,
    1688
-  ]
+  ],
+  "despill_mode": "clamp"
  },
  "life-movimentacoes": {
   "photo": "2aGN-B-AdWg",
@@ -724,6 +725,100 @@
    1190,
    2855,
    3640
-  ]
+  ],
+  "despill_mode": "clamp"
+ },
+ "life-ranking": {
+  "photo": "nksMFDCF214",
+  "shot": "m-ranking.png",
+  "radius": 0.03,
+  "chroma": true,
+  "quad": [
+   [
+    1121,
+    293
+   ],
+   [
+    1464,
+    274
+   ],
+   [
+    1507,
+    1000
+   ],
+   [
+    1174,
+    1027
+   ]
+  ],
+  "crop": [
+   764,
+   136,
+   1864,
+   1164
+  ],
+  "despill_mode": "clamp"
+ },
+ "life-radar": {
+  "photo": "Pfxz-t5ir9w",
+  "shot": "m-radar.png",
+  "radius": 0.03,
+  "chroma": true,
+  "quad": [
+   [
+    743,
+    348
+   ],
+   [
+    1181,
+    190
+   ],
+   [
+    1576,
+    1142
+   ],
+   [
+    1175,
+    1353
+   ]
+  ],
+  "crop": [
+   257,
+   0,
+   2063,
+   1688
+  ],
+  "despill_mode": "clamp"
+ },
+ "life-metas": {
+  "photo": "j057XaKarJY",
+  "shot": "m-metas.png",
+  "radius": 0.03,
+  "chroma": true,
+  "quad": [
+   [
+    1067,
+    275
+   ],
+   [
+    1541,
+    176
+   ],
+   [
+    1817,
+    1154
+   ],
+   [
+    1330,
+    1277
+   ]
+  ],
+  "crop": [
+   537,
+   0,
+   2343,
+   1688
+  ],
+  "despill_mode": "clamp"
  }
 }

@@ -66,3 +66,11 @@ achou o dia sem post e publicou de novo (`DgRJaMwDZOI`).
 **Correção (28/11):**
 - O publicador consulta o próprio Instagram e Facebook antes de postar (`postedTodayOnPlatforms`): se já há post de hoje a partir das 18:00, não posta e atualiza o state. Vale também para `--force`.
 - O passo "persist state" tenta o push até 5 vezes, com espera crescente.
+
+## 2026-11-30 · Aprendizados deste lote (não chegou a publicar)
+
+- **Despill criava pontos rosados** em fundo cinza-esverdeado (parede, mármore, teclas). Isso afetou `life-subcarteiras` (publicado em 30/11, efeito sutil) e as fotos de 02/12 e 04/12, refeitas antes de publicar. Usar `"despill_mode": "clamp"` em toda foto nova.
+- **Polegar sobre a tela** (regra 7): `1ogDX3ENG5U` foi descartada porque o polegar cobria o 4º item e a barra de navegação.
+- **Tela pequena na foto** (notebook com tela de 600 px em 3000) deixa o print ilegível. Escolher fotos em que a tela ocupe pelo menos ~1/4 da largura, ou recortar mais fechado.
+- **Recorte largo e baixo do Android** (card de 1080 × 600) fica minúsculo dentro do celular. Usar `variant: "card"` e recortar exatamente na borda do cartão do app, sem a margem escura nem a barra de rolagem.
+- **Conferir se todo número citado aparece na imagem:** o Gordon do preço justo ficou cortado no fim do celular. A versão do site em 760 px mostra os três métodos juntos.

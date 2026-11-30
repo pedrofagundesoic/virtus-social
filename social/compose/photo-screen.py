@@ -14,6 +14,7 @@ photos/screens.json: { "<out-id>": { "photo": "<id da foto>", "shot": "<arquivo 
     "blur": 0 (px de desfoque, para casar com a nitidez da foto),
     "occlude": false (true = devolve os pixels da foto que não parecem tela: manga, dedos na frente),
     "chroma": false (foto com tela verde: print só onde a foto é verde, + despill),
+    "despill_mode": "clamp" (opcional: só iguala g a r — não cria pontos rosados em fundo cinza-esverdeado),
     "chroma_box": [[x0,y0,x1,y1], ...] (opcional: limita o chroma a essas caixas — notch, dedos),
     "occlude_box": [x0,y0,x1,y1] (opcional: só procura oclusão dentro desta caixa — evita trazer de volta imagens escuras da tela antiga) } }
 Saída: photos/<out-id>.jpg — referenciar no posts.json com "photo": "<out-id>".
@@ -117,7 +118,11 @@ def make(out_id, e):
         near = np.zeros(r.shape, bool); near[max(0, min(ys) - m):max(ys) + m, max(0, min(xs) - m):max(xs) + m] = True
         f = e.get('despill', 0.86)
         spill = near & (gg > r) & (r > bl * 1.15) & (r > 60)   # só pixel de fato esverdeado: g > r; neutros e fundo ficam intactos
-        arr[..., 1] = np.where(spill, r * f, gg)
+        if e.get('despill_mode') == 'clamp':   # 30/11: fundo cinza-esverdeado virava pontos rosados com r*f; clamp deixa o pixel neutro
+            spill &= (gg - r) > 4
+            arr[..., 1] = np.where(spill, r, gg)
+        else:
+            arr[..., 1] = np.where(spill, r * f, gg)
         arr[..., 2] = np.where(spill, np.maximum(bl, r * f * 0.72), bl)   # devolve o azul que o verde "comeu" (senão fica laranja)
         warped = Image.fromarray(arr.clip(0, 255).astype('uint8'), 'RGBA')
     warped.alpha_composite(layer)
