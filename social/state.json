@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-04",
-  "lastSlug": "2026-12-03-bloqueio-biometrico",
-  "startedAt": "2026-12-05T01:19:33.655Z",
+  "lastRunDate": "2026-12-05",
+  "lastSlug": "2026-12-04-corrigir-lancamento",
+  "startedAt": "2026-12-06T00:31:30.855Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-04",
+  "attemptsDate": "2026-12-05",
   "missAlertDate": "2026-12-01"
  },
  "social_post_log": {
@@ -621,6 +621,15 @@
    "count": 1,
    "fb": "1337364702788353_122140515225469153",
    "ig": "18077951096501841"
+  },
+  "2026-12-04-corrigir-lancamento": {
+   "date": "2026-12-05",
+   "at": "2026-12-06T00:31:10.287Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-04-corrigir-lancamento.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122140743285469153",
+   "ig": "18134948630485702"
   }
  }
 }
