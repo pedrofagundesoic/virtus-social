@@ -820,5 +820,67 @@
    1688
   ],
   "despill_mode": "clamp"
+ },
+ "life-fluxo-renda": {
+  "photo": "40ep_8-WdFw",
+  "shot": "m-fluxo-renda.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1148,
+    215
+   ],
+   [
+    1682,
+    264
+   ],
+   [
+    1571,
+    1382
+   ],
+   [
+    1047,
+    1323
+   ]
+  ],
+  "crop": [
+   457,
+   0,
+   2263,
+   1688
+  ]
+ },
+ "life-retrospectiva": {
+  "photo": "hWKBpbnkLk8",
+  "shot": "m-proventos-topo.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1439,
+    286
+   ],
+   [
+    1913,
+    205
+   ],
+   [
+    2117,
+    1200
+   ],
+   [
+    1619,
+    1287
+   ]
+  ],
+  "crop": [
+   867,
+   0,
+   2673,
+   1688
+  ]
  }
 }

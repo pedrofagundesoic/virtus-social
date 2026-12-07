@@ -2,9 +2,9 @@
 
 Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 e 13/10/2026; o texto completo de cada uma está no histórico do git).
 
-**Última verificação:** 30/11/2026.
+**Última verificação:** 07/12/2026.
 - **Web:** desktop 1440×900 e celular 390×844.
-- **Android:** **v1.5.5** (Galaxy S25).
+- **Android:** **v1.5.7** (Galaxy S25).
 - **Conta de testes:** 15 ativos em 4 corretoras, compras de 2022–2023.
 - **Fontes de conferência:** Yahoo Finance, Banco Central (séries 432, 433, 4389 e 13522), notícias do balanço 3T26 da Petrobras, resolvedores de DNS públicos e texto consolidado da Resolução CVM 20.
 
@@ -16,37 +16,6 @@ Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 
 ---
 
 ## 1. Em aberto
-
-### 🔴 1.11 Moeda base em Dólar ou Euro só troca o símbolo (novo, 30/11)
-
-**Onde:** Android, Conta → Moeda base.
-
-**O que acontece:** com Dólar (US$), o patrimônio de R$ 66.402,10 passa a aparecer como **$66,402.10**, o mesmo número, sem converter. Pela PTAX de 30/11 (5,5501), seriam cerca de US$ 11.964. O resultado (+$29,046.65) e a rentabilidade de 12 meses ($7,135.58) também não são convertidos. Além disso, o valor usa ponto decimal ("66,402.10") enquanto os percentuais continuam com vírgula ("+47,22%").
-
-**Sugestão:**
-- Converter pela PTAX do dia (série 1 do BCB, a mesma já usada na comparação com o dólar).
-- Para o resultado, converter cada data pela cotação daquela data.
-- Manter o formato brasileiro nos números ("US$ 11.964,00").
-- Enquanto a conversão não existir, esconder a opção.
-
-A configuração foi testada e voltou para Real logo em seguida.
-
-### 🟡 1.12 Comparação com o dólar no período "Mês" usa a base errada (novo, 30/11)
-
-**Onde:** Android, Análises → Rentabilidade → Mês → Comparação.
-
-**O que aparece:** USD/BRL +1,03% em novembro.
-
-**Conferido no BCB (PTAX, série 1):** de 30/10 (5,4212) a 30/11 (5,5501) a alta foi de **+2,38%**. O +1,03% sai de 03/11 (5,4935), o primeiro dia útil de novembro: o app usa como base o primeiro dia do mês em vez do fechamento do mês anterior. No período "Ano" a base está certa (31/12/2025 → +0,87%).
-
-Os demais índices do mês conferem:
-- CDI +0,92%
-- Selic +0,97%
-- IPCA de outubro +0,14%
-- Ibovespa +6,21%
-- S&P 500 −3,10%
-
-**Sugestão:** usar o fechamento do último dia útil antes do período, como já acontece com o Ibovespa.
 
 ### 🟡 1.13 Lançamentos absurdos são aceitos sem aviso (novo, 30/11)
 
@@ -67,13 +36,13 @@ O CSV de lançamentos da conta de testes tem quatro registros de maio de 2026 qu
 
 **Achado ao apagar:** os lançamentos de BBDC3 e ITUB4 não aparecem em nenhuma tela, nem no site nem no app, porque a posição desses ativos é zero ou negativa. O ativo some da Carteira e não há lista de posições encerradas. Para apagar, foi preciso fazer uma compra temporária de 1 ação (BBDC3) e de 4 ações (ITUB4), apagar os lançamentos e depois a compra temporária. **Sugestão:** uma seção "Posições encerradas" na Carteira, ou uma lista de todos os lançamentos em Conta, com editar e excluir.
 
-### ⚪ 1.14 Pequenos pontos (novo, 30/11)
+### ⚪ 1.14 Pequenos pontos (30/11; revisto em 07/12)
 
-- **Distribuição por setor (Android):** "Finance" e "Utilities" aparecem em inglês, e "Finance" (13,1%) fica separado de "Serviços Financeiros" (11,5%). **Sugestão:** traduzir e unificar a classificação.
-- **Projeção 12 meses (Android):** o texto diz "Estimativa nov/26–out/27", mas em 30/11 novembro já terminou e entra no "Recebido últimos 12M" (dez/25–nov/26). **Sugestão:** a projeção começar em dez/26.
-  - O balão que aparece ao tocar na barra (por exemplo "12 · R$ 1.139,06") poderia dizer "dez/26".
-  - Opcional: a inicial do mês embaixo de cada barra, para quem só passa o olho.
-- **Datas na lista de proventos (Android):** "26 de Nov., 2026". **Sugestão:** "26 de nov. de 2026" ou "26/11/2026".
+- **Resolvido em 07/12:**
+  - os setores agora dizem "Holdings", sem "Finance" ou "Utilities";
+  - a Projeção 12 meses diz "dez/26–nov/27".
+- **Ainda não reconferido:** o formato das datas na lista de proventos ("26 de Nov., 2026"). Em dezembro ainda não houve provento para conferir.
+- **Novo (07/12):** em Análises, na mesma tela, o "Valor atual" do período mostra R$ 63.761,95 e o total da Distribuição mostra R$ 63.803,25, uma diferença de R$ 41,30. Parece cotação tirada em momentos diferentes. **Sugestão:** usar a mesma leitura de cotações nos dois blocos.
 
 ### 🟡 1.3 Titãs da Renda: pontos a completar (12/11; atualizado 16/11)
 
@@ -293,6 +262,10 @@ Esses números saem da API como ela respondeu em 28/10/2026 e podem mudar com re
 
 | Item | Resolvido em | Como ficou |
 |---|---|---|
+| Moeda base em Dólar ou Euro sem conversão | 07/12 | Converte pela PTAX do dia (€ 10.348,11 = R$ 63.761,95 ÷ 6,1617), no formato brasileiro |
+| Dólar no período "Mês" com base no 1º dia útil | 07/12 | Base no fechamento do mês anterior (PTAX 30/11 → +2,17%) |
+| Setores em inglês ("Finance", "Utilities") | 07/12 | "Holdings" e nomes em português |
+| Projeção 12 meses começando no mês já fechado | 07/12 | "Estimativa dez/26–nov/27" |
 | Resultado do trimestre em holdings (BBSE3) | 30/11 | Receita "não se aplica", com nota explicativa; EBITDA e lucro definidos na tela |
 | Variação do lucro de PETR4 3T26 | 30/11 | +21,5%, igual ao divulgado |
 | Nota VRE diferente entre app e site | 30/11 | PSSA3 79, CPFE3 70, SAPR11 85 nos dois |
