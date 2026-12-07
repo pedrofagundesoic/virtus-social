@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-06",
-  "lastSlug": "2026-12-05-aplicado-e-retorno",
-  "startedAt": "2026-12-07T00:36:10.698Z",
+  "lastRunDate": "2026-12-07",
+  "lastSlug": "2026-12-06-tributacao-2026",
+  "startedAt": "2026-12-07T21:20:03.481Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-06",
+  "attemptsDate": "2026-12-07",
   "missAlertDate": "2026-12-01"
  },
  "social_post_log": {
@@ -639,6 +639,15 @@
    "count": 1,
    "fb": "1337364702788353_122140989447469153",
    "ig": "18113319191613168"
+  },
+  "2026-12-06-tributacao-2026": {
+   "date": "2026-12-07",
+   "at": "2026-12-07T21:19:51.019Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-06-tributacao-2026.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122141190363469153",
+   "ig": "17882828883565235"
   }
  }
 }
