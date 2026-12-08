@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-07",
-  "lastSlug": "2026-12-06-tributacao-2026",
-  "startedAt": "2026-12-07T21:20:03.481Z",
+  "lastRunDate": "2026-12-08",
+  "lastSlug": "2026-12-07-ranking-proventos",
+  "startedAt": "2026-12-08T21:32:11.717Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-07",
+  "attemptsDate": "2026-12-08",
   "missAlertDate": "2026-12-01"
  },
  "social_post_log": {
@@ -648,6 +648,15 @@
    "count": 1,
    "fb": "1337364702788353_122141190363469153",
    "ig": "17882828883565235"
+  },
+  "2026-12-07-ranking-proventos": {
+   "date": "2026-12-08",
+   "at": "2026-12-08T21:31:49.626Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-07-ranking-proventos.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122141424819469153",
+   "ig": "18123802240984303"
   }
  }
 }
