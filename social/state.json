@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-10",
-  "lastSlug": "2026-12-09-tres-metodos",
-  "startedAt": "2026-12-11T02:50:46.734Z",
+  "lastRunDate": "2026-12-11",
+  "lastSlug": "2026-12-10-projecao-12-meses",
+  "startedAt": "2026-12-12T02:47:30.709Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-10",
+  "attemptsDate": "2026-12-11",
   "missAlertDate": "2026-12-01"
  },
  "social_post_log": {
@@ -675,6 +675,15 @@
    "count": 1,
    "fb": "1337364702788353_122141949495469153",
    "ig": "18499811341105286"
+  },
+  "2026-12-10-projecao-12-meses": {
+   "date": "2026-12-11",
+   "at": "2026-12-12T02:47:18.407Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-10-projecao-12-meses.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122142171447469153",
+   "ig": "18140275909638664"
   }
  }
 }
