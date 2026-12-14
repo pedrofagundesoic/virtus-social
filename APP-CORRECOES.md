@@ -2,9 +2,9 @@
 
 Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 e 13/10/2026; o texto completo de cada uma está no histórico do git).
 
-**Última verificação:** 07/12/2026.
+**Última verificação:** 14/12/2026.
 - **Web:** desktop 1440×900 e celular 390×844.
-- **Android:** **v1.5.7** (Galaxy S25).
+- **Android:** **v1.5.8** (Galaxy S25).
 - **Conta de testes:** 15 ativos em 4 corretoras, compras de 2022–2023.
 - **Fontes de conferência:** Yahoo Finance, Banco Central (séries 432, 433, 4389 e 13522), notícias do balanço 3T26 da Petrobras, resolvedores de DNS públicos e texto consolidado da Resolução CVM 20.
 
@@ -36,23 +36,24 @@ O CSV de lançamentos da conta de testes tem quatro registros de maio de 2026 qu
 
 **Achado ao apagar:** os lançamentos de BBDC3 e ITUB4 não aparecem em nenhuma tela, nem no site nem no app, porque a posição desses ativos é zero ou negativa. O ativo some da Carteira e não há lista de posições encerradas. Para apagar, foi preciso fazer uma compra temporária de 1 ação (BBDC3) e de 4 ações (ITUB4), apagar os lançamentos e depois a compra temporária. **Sugestão:** uma seção "Posições encerradas" na Carteira, ou uma lista de todos os lançamentos em Conta, com editar e excluir.
 
-### ⚪ 1.14 Pequenos pontos (30/11; revisto em 07/12)
+### 🟡 1.15 Safety score: anos seguidos param em 15 (novo, 14/12)
 
-- **Resolvido em 07/12:**
-  - os setores agora dizem "Holdings", sem "Finance" ou "Utilities";
-  - a Projeção 12 meses diz "dez/26–nov/27".
-- **Ainda não reconferido:** o formato das datas na lista de proventos ("26 de Nov., 2026"). Em dezembro ainda não houve provento para conferir.
-- **Novo (07/12):** em Análises, na mesma tela, o "Valor atual" do período mostra R$ 63.761,95 e o total da Distribuição mostra R$ 63.803,25, uma diferença de R$ 41,30. Parece cotação tirada em momentos diferentes. **Sugestão:** usar a mesma leitura de cotações nos dois blocos.
+TAEE11 mostra "15 anos seguidos pagando", no app e no site. O histórico do Yahoo tem proventos em todos os anos de 2008 a 2026, ou seja, 19. Em BBSE3 o número está certo (14 anos, de 2013 a 2026). Parece haver um teto de 15 na conta.
+
+**Sugestão:** mostrar o número real, ou "15 anos ou mais".
+
+### ⚪ 1.16 Pequenos pontos (novo, 14/12)
+
+- **Selo antigo:** em Nova aplicação, o Android ainda diz "Importar nota de corretagem (Premium)". Agora há um plano só. **Sugestão:** tirar "(Premium)" e procurar outros selos no app e no site.
+- **Payout diferente:** o Safety score de TAEE11 mostra ≈62% no Android e ≈63% no site. A conta (DY × P/L) dá 62,9%, então o certo é 63%: o Android parece truncar em vez de arredondar.
+- **Próximos pagamentos no site:** o título diz "10 anunciados", mas a lista mostra 8 e não avisa que há mais. O Android resolve bem: "+ 4 pagamentos mais à frente".
+- **Para conferir:** em Nova aplicação, o Android mostrou só "+ Outra" em "Onde está esse ativo?", embora a conta tenha ativos em 4 instituições. Vi uma vez só; pode ter sido o carregamento.
 
 ### 🟡 1.3 Titãs da Renda: pontos a completar (12/11; atualizado 16/11)
 
 - **Nota × composição: resolvido.** A tela agora diz "Nota VRE e pilares calculados no rebalanceamento de 01/10/2026".
 - **Textos antigos:** confirmar que os textos por empresa não ficaram acessíveis por API, cache ou versões antigas do app.
 - **Divulgação:** manter sem citar o retorno do backtest em anúncios.
-
-### 🟡 1.4 Calendário como função do plano grátis? (ideia, 09/11)
-
-O público de dividendos quer saber quando as empresas pagam, e o Mapa de Dividendos é só Premium. **Sugestão a avaliar:** mostrar no plano grátis as 5 primeiras linhas, ou apenas o mês atual, com o restante borrado. Não testei com conta grátis.
 
 ### ⚪ 1.5 Para o desenvolvedor conferir (inconclusivo)
 
@@ -262,6 +263,10 @@ Esses números saem da API como ela respondeu em 28/10/2026 e podem mudar com re
 
 | Item | Resolvido em | Como ficou |
 |---|---|---|
+| Datas "26 de Nov., 2026" na lista de proventos | 14/12 | "14/12/2026" |
+| Valor atual × total da Distribuição com R$ 41,30 de diferença | 14/12 | Iguais (R$ 61.810,65) |
+| Gráfico da projeção sem os meses | 14/12 | Inicial do mês embaixo de cada barra |
+| Calendário no plano grátis (ideia de 09/11) | 14/12 | Sem efeito: não há mais plano grátis |
 | Moeda base em Dólar ou Euro sem conversão | 07/12 | Converte pela PTAX do dia (€ 10.348,11 = R$ 63.761,95 ÷ 6,1617), no formato brasileiro |
 | Dólar no período "Mês" com base no 1º dia útil | 07/12 | Base no fechamento do mês anterior (PTAX 30/11 → +2,17%) |
 | Setores em inglês ("Finance", "Utilities") | 07/12 | "Holdings" e nomes em português |

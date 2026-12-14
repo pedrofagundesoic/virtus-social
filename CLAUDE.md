@@ -13,6 +13,7 @@ Publisher = GitHub Actions (Opção B). Fila pública = GitHub Pages (`docs/soci
 - Nada com tema IA (conteúdo, telas ou hashtags).
 - Nunca recomendar compra/venda de ativo específico nem prometer rentabilidade. Preço-alvo e ranking são mostrados como recurso do app, com "Não é recomendação de investimento".
 - Legendas citam só números visíveis na imagem.
+- Oferta desde 14/12/2026: app pago, "Teste grátis por 14 dias" (só no plano mensal). Nunca "conta gratuita" nem selo PREMIUM.
 - Headline ≤ 2 linhas, uma frase em `<em>`, letras miúdas sempre presentes.
 - Screenshots reais do app (web via Playwright, Android via adb, iOS via prints das lojas). Nunca recriar telas em HTML.
 - Misturar famílias `app` e `life`; rodar plataforma (iPhone / Android / web); não repetir tema na mesma semana.
@@ -25,6 +26,7 @@ Publisher = GitHub Actions (Opção B). Fila pública = GitHub Pages (`docs/soci
 3. `queue.future < 3` → produzir 3–7 datados. `bank ≤ 21` → produzir evergreens até ≥ 24.
 4. Nunca editar `docs/social/queue.json` à mão; sempre `build.py --queue`.
 5. Antes de montar um lote, ler `social/compose/QUALIDADE.md` (falhas já publicadas e como evitar).
+6. Testar o link da bio: `py -3.12 social/compose/check-link.py` (destino, UTMs, oferta no site e link que está na bio). Deu ERRO → avisar o dono antes de produzir posts.
 
 ## Toda sessão, por último
 Limpar a pasta: `py -3.12 build.py --prune`, apagar `social/compose/__pycache__` e `photos/qa/`, esvaziar o scratchpad da sessão e `git gc --prune=now`. Nunca apagar o que está pendente na fila nem a memória do projeto. Dizer ao dono quanto foi liberado.
@@ -40,6 +42,8 @@ cd C:\dev\Virtus ; git add -A ; git commit -m "social: refill" ; git push
 Fotos com aparelho (família life, `device: inphoto`): `photo-screen.py --detect <foto> x y` (ou `--detect-green` para tela verde) sugere o quad;
 `photo-screen.py <id>` compõe e avisa SOBRA DE TELA; `qa-photo.py <id>` gera a folha de cantos ampliados. Regras em `QUALIDADE.md`.
 Evidência antes de "pronto": `curl.exe "https://pedrofagundesoic.github.io/virtus-social/social/queue.json"` mostra os slugs novos e cada PNG abre pela URL pública.
+
+Scripts prontos em `social/compose/tools/` (rodar de dentro do scratchpad): `audit.py` e `common.py` (site), `ui.sh`/`tapt.sh`/`goto.sh`/`dump.sh`/`ashot.sh` (Android; exportar `T=<pasta tools>`), `unsplash.py` (fotos), `sheet.py` (folha de revisão).
 
 ## Memória do projeto
 - `social/compose/posts.json` = histórico completo de todos os posts (legenda, data, tela usada). A fila pública só tem os pendentes.

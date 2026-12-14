@@ -882,5 +882,98 @@
    2673,
    1688
   ]
+ },
+ "life-resultados": {
+  "photo": "3pw3GfCVxFU",
+  "shot": "m-cal-resultados.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1285,
+    196
+   ],
+   [
+    1922,
+    186
+   ],
+   [
+    1961,
+    1511
+   ],
+   [
+    1334,
+    1549
+   ]
+  ],
+  "crop": [
+   722,
+   0,
+   2528,
+   1688
+  ]
+ },
+ "life-ir": {
+  "photo": "9H07NvtyU6c",
+  "shot": "m-ir.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1293,
+    328
+   ],
+   [
+    1829,
+    317
+   ],
+   [
+    1819,
+    1520
+   ],
+   [
+    1254,
+    1492
+   ]
+  ],
+  "crop": [
+   738,
+   156,
+   2360,
+   1672
+  ]
+ },
+ "life-ferramentas": {
+  "photo": "XdRvMhzLTvU",
+  "shot": "analises-menu.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1961,
+    133
+   ],
+   [
+    2336,
+    215
+   ],
+   [
+    2139,
+    1015
+   ],
+   [
+    1779,
+    910
+   ]
+  ],
+  "crop": [
+   1423,
+   0,
+   2685,
+   1180
+  ]
  }
 }
