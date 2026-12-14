@@ -9,7 +9,7 @@ ficam em `%USERPROFILE%\.social.env` e nos Secrets do GitHub.
 | 1 | **Virtus — Gestão de Patrimônio** (carteira de investimentos com foco em proventos). Web, iOS e Android.<br>Site: https://www.virtusapp.com.br/<br>iOS: https://apps.apple.com/br/app/virtus-gest%C3%A3o-de-patrim%C3%B4nio/id6781425287<br>Android: https://play.google.com/store/apps/details?id=com.correiavirtus.virtus |
 | 2 | Sem página escolhedora. Link na bio = site raiz `https://www.virtusapp.com.br/` |
 | 3 | Conta demo com dados fictícios (login em `/entrar`). Credenciais só em `.social.env` (`VIRTUS_DEMO_EMAIL`, `VIRTUS_DEMO_PASSWORD`). |
-| 4 | Rodapé: **"Crie sua conta gratuita."** + "virtusapp.com.br — link na bio." |
+| 4 | Rodapé: **"Teste grátis por 14 dias."** (desde 14/12/2026; antes era "Crie sua conta gratuita.") + "virtusapp.com.br — link na bio." |
 
 ## B — Meta
 | # | Resposta |

@@ -2,99 +2,57 @@
  "_readme": "Fila diária. posts = datados ainda não publicados, em ordem (postados uma vez quando vencem). evergreen = banco: nunca postado primeiro, depois o menos recente com ≥ SOCIAL_REPEAT_DAYS (21). Já publicados ficam só em social/compose/posts.json. Gerado por build.py --queue — nunca editar à mão.",
  "posts": [
   {
-   "slug": "2026-12-06-tributacao-2026",
-   "image": "2026-12-06-tributacao-2026.png",
-   "caption": "Desde janeiro de 2026, dividendos acima de R$ 50.000 no mês, pagos pela mesma empresa à mesma pessoa, têm retenção de 10% de IR na fonte (Lei 15.270/2025).\n\nNa aba Proventos do app do Virtus, o card Tributação 2026 faz essa conta com os seus lançamentos. Na imagem: IRRF estimado de R$ 0,00. Nenhum mês passou do limite, então a carteira continua isenta.\n\nConfira sempre com o seu contador e com as regras da Receita Federal.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#dividendos #impostoderenda #tributacao #investimentos #b3",
-   "date": "2026-12-06"
-  },
-  {
-   "slug": "2026-12-07-ranking-proventos",
-   "image": "2026-12-07-ranking-proventos.png",
-   "caption": "Pagar dividendo num ano é fácil. Difícil é pagar por décadas, inclusive nas crises.\n\nO Ranking de Proventos do Virtus, novo nome das Melhores Pagadoras, dá uma nota de 0 a 100 ao histórico de proventos de cada empresa desde o Plano Real, deflacionado pelo IPCA. Pesam consistência, crescimento real, resiliência em crises, regularidade e yield histórico. Na imagem, o topo da lista, com notas 88 e 87.\n\nHistórico não garante pagamentos futuros.\n\nNo celular, direto pelo navegador.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#dividendos #proventos #rendapassiva #acoes #b3",
-   "date": "2026-12-07"
-  },
-  {
-   "slug": "2026-12-08-seis-referencias",
-   "image": "2026-12-08-seis-referencias.png",
-   "caption": "Bater o CDI, o Ibovespa ou a inflação? Cada referência conta uma história diferente.\n\nEm Análises, o app do Virtus coloca a carteira lado a lado com seis referências no período escolhido. Na imagem, 2026 até 30/11: a carteira ficou 4,86 p.p. acima do IPCA e 1,67 p.p. acima do S&P 500, mas 3,82 p.p. abaixo do CDI e 1,73 p.p. abaixo do Ibovespa.\n\nCDI, Selic, IPCA e dólar vêm do Banco Central.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Rentabilidade passada não garante rentabilidade futura. Não é recomendação de investimento.\n\n#rentabilidade #cdi #ibovespa #ipca #investimentos",
-   "date": "2026-12-08"
-  },
-  {
-   "slug": "2026-12-09-tres-metodos",
-   "image": "2026-12-09-tres-metodos.png",
-   "caption": "Preço justo não é um número só. Depende da pergunta que você faz.\n\nNa página de cada ação, o Virtus calcula três métodos e mostra a fórmula de cada um. Na imagem, BBSE3: R$ 76,50 por Bazin, que olha os dividendos; R$ 27,19 por Graham, que olha lucro e patrimônio; e R$ 67,54 pelo modelo de Gordon. Mesma empresa, conclusões diferentes. Por isso o app mostra as premissas.\n\nNo computador ou no celular, com a mesma conta.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nÉ uma heurística, não uma previsão de preço. Não é recomendação de investimento.\n\n#precojusto #valuation #acoes #investimentos #b3",
-   "date": "2026-12-09"
-  },
-  {
-   "slug": "2026-12-10-projecao-12-meses",
-   "image": "2026-12-10-projecao-12-meses.png",
-   "caption": "Quanto a sua carteira deve pagar em proventos nos próximos 12 meses?\n\nNa aba Proventos do app do Virtus, a Projeção 12 meses soma o que já foi anunciado com o que cada ativo pagou no mesmo mês do ano anterior. Na imagem: R$ 5.774,78 recebidos nos últimos 12 meses e R$ 6.187,80 projetados para os próximos 12. Um toque na barra mostra o mês: no 12, dezembro, R$ 1.139,06.\n\nÉ uma estimativa com base no histórico, não uma garantia de pagamento.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#proventos #dividendos #rendapassiva #fiis #investimentos",
-   "date": "2026-12-10"
-  },
-  {
-   "slug": "2026-12-11-radar-insiders",
-   "image": "2026-12-11-radar-insiders.png",
-   "caption": "Quem administra a empresa está comprando ou vendendo as próprias ações?\n\nO Radar de insiders do Virtus reúne as negociações de administradores divulgadas à CVM nos últimos 6 meses, em 253 empresas. Dá para filtrar por compra, venda, só os casos fortes, a sua carteira ou a sua Watchlist.\n\nMovimentação da diretoria é uma informação, não um sinal de compra ou venda.\n\nNo celular, direto pelo navegador.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#insiders #cvm #acoes #investimentos #b3",
-   "date": "2026-12-11"
-  },
-  {
-   "slug": "2026-12-12-mapa-de-ativos",
-   "image": "2026-12-12-mapa-de-ativos.png",
-   "caption": "Qual ativo pesa mais na sua carteira? Dá para ver sem fazer conta.\n\nNo Mapa de ativos do app do Virtus, cada bloco é um ativo: quanto maior o bloco, maior o valor de mercado. A cor separa as classes. Na imagem: R$ 47.164,90 em Ações BR (71,0%) e R$ 19.237,20 em Fundos Imobiliários (29,0%).\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#carteiradeinvestimentos #diversificacao #acoes #fiis #investimentos",
-   "date": "2026-12-12"
-  },
-  {
    "slug": "2026-12-13-metas",
    "image": "2026-12-13-metas.png",
-   "caption": "Meta sem número vira desejo.\n\nEm Metas, o Virtus acompanha uma meta de patrimônio e uma de renda passiva até a data que você escolher. Na imagem: 44% de R$ 150.000,00 de patrimônio e 48% de R$ 12.000,00 em proventos por ano. Para chegar lá até dezembro de 2030, faltam R$ 1.706,08 de aporte por mês e R$ 127,05 a mais de renda mensal.\n\nA conta é conservadora: não considera valorização.\n\nNo celular, direto pelo navegador.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#metasfinanceiras #rendapassiva #independenciafinanceira #investimentos #dividendos",
+   "caption": "Meta sem número vira desejo.\n\nEm Metas, o Virtus acompanha uma meta de patrimônio e uma de renda passiva até a data que você escolher. Na imagem: 44% de R$ 150.000,00 de patrimônio e 48% de R$ 12.000,00 em proventos por ano. Para chegar lá até dezembro de 2030, faltam R$ 1.706,08 de aporte por mês e R$ 127,05 a mais de renda mensal.\n\nA conta é conservadora: não considera valorização.\n\nNo celular, direto pelo navegador.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#metasfinanceiras #rendapassiva #independenciafinanceira #investimentos #dividendos",
    "date": "2026-12-13"
   },
   {
    "slug": "2026-12-15-planilha",
    "image": "2026-12-15-planilha.png",
-   "caption": "Gosta de conferir tudo na planilha? O Virtus não prende os seus dados.\n\nEm Conta, o app exporta três arquivos CSV: posições, lançamentos (ordens) e proventos recebidos. Eles abrem no Excel, no Numbers e no Google Sheets, e ajudam a conferir a carteira ou a preparar o imposto de renda.\n\nNo celular, você escolhe onde salvar ou com quem compartilhar.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#planilha #controlefinanceiro #impostoderenda #investimentos #dividendos",
+   "caption": "Gosta de conferir tudo na planilha? O Virtus não prende os seus dados.\n\nEm Conta, o app exporta três arquivos CSV: posições, lançamentos (ordens) e proventos recebidos. Eles abrem no Excel, no Numbers e no Google Sheets, e ajudam a conferir a carteira ou a preparar o imposto de renda.\n\nNo celular, você escolhe onde salvar ou com quem compartilhar.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nNão é recomendação de investimento.\n\n#planilha #controlefinanceiro #impostoderenda #investimentos #dividendos",
    "date": "2026-12-15"
   },
   {
    "slug": "2026-12-16-de-onde-vem-a-renda",
    "image": "2026-12-16-de-onde-vem-a-renda.png",
-   "caption": "A sua renda passiva vem mais de dividendos, de JCP ou de fundos imobiliários?\n\nNa aba Proventos, o Virtus abre os últimos 12 meses por tipo e por pagador. Na imagem: R$ 2.231,16 em dividendos (39%), R$ 1.388,72 em JCP (24%) e R$ 2.154,90 em rendimentos (37%), somando R$ 5.774,78. No topo de quem paga, o MXRF11, com R$ 952,00.\n\nNo celular, direto pelo navegador.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#rendapassiva #dividendos #jcp #fiis #proventos",
+   "caption": "A sua renda passiva vem mais de dividendos, de JCP ou de fundos imobiliários?\n\nNa aba Proventos, o Virtus abre os últimos 12 meses por tipo e por pagador. Na imagem: R$ 2.231,16 em dividendos (39%), R$ 1.388,72 em JCP (24%) e R$ 2.154,90 em rendimentos (37%), somando R$ 5.774,78. No topo de quem paga, o MXRF11, com R$ 952,00.\n\nNo celular, direto pelo navegador.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#rendapassiva #dividendos #jcp #fiis #proventos",
    "date": "2026-12-16"
   },
   {
    "slug": "2026-12-17-uma-corretora-por-vez",
    "image": "2026-12-17-uma-corretora-por-vez.png",
-   "caption": "Tem investimento em mais de uma corretora? Dá para olhar uma de cada vez.\n\nNa Carteira do app do Virtus, um toque filtra as posições por corretora ou por classe de ativo, e o subtotal acompanha. Na imagem, só a BTG Pactual: 4 ativos, R$ 15.383,80, +9,2% e R$ 5.052,57 em proventos.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#corretora #carteiradeinvestimentos #investimentos #acoes #fiis",
+   "caption": "Tem investimento em mais de uma corretora? Dá para olhar uma de cada vez.\n\nNa Carteira do app do Virtus, um toque filtra as posições por corretora ou por classe de ativo, e o subtotal acompanha. Na imagem, só a BTG Pactual: 4 ativos, R$ 15.383,80, +9,2% e R$ 5.052,57 em proventos.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#corretora #carteiradeinvestimentos #investimentos #acoes #fiis",
    "date": "2026-12-17"
   },
   {
    "slug": "2026-12-18-indicadores",
    "image": "2026-12-18-indicadores.png",
-   "caption": "P/L, P/VP, DY, ROE: dá para ver tudo sem trocar de site.\n\nNa página de cada ação, o Virtus coloca a sua posição e os indicadores lado a lado. Na imagem, TAEE11: P/L de 8,13, P/VP de 1,63, dividend yield de 7,74% e ROE de 20,01%, junto do yield on cost de 7,48% da posição.\n\nNo computador ou no celular, com a mesma conta.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nIndicadores com dados públicos da BRAPI. Dados de amostra. Não é recomendação de investimento.\n\n#indicadores #analisefundamentalista #acoes #dividendos #b3",
+   "caption": "P/L, P/VP, DY, ROE: dá para ver tudo sem trocar de site.\n\nNa página de cada ação, o Virtus coloca a sua posição e os indicadores lado a lado. Na imagem, TAEE11: P/L de 8,13, P/VP de 1,63, dividend yield de 7,74% e ROE de 20,01%, junto do yield on cost de 7,48% da posição.\n\nNo computador ou no celular, com a mesma conta.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nIndicadores com dados públicos da BRAPI. Dados de amostra. Não é recomendação de investimento.\n\n#indicadores #analisefundamentalista #acoes #dividendos #b3",
    "date": "2026-12-18"
   },
   {
    "slug": "2026-12-19-claro-ou-escuro",
    "image": "2026-12-19-claro-ou-escuro.png",
-   "caption": "De dia, tema claro. À noite, escuro. Ou o que o seu celular mandar.\n\nEm Conta, na opção Aparência, o app do Virtus oferece três escolhas: Sistema, Claro e Escuro. Na imagem, a mesma carteira nos dois temas, com patrimônio de R$ 63.748,55.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#app #modoescuro #investimentos #dividendos #financaspessoais",
+   "caption": "De dia, tema claro. À noite, escuro. Ou o que o seu celular mandar.\n\nEm Conta, na opção Aparência, o app do Virtus oferece três escolhas: Sistema, Claro e Escuro. Na imagem, a mesma carteira nos dois temas, com patrimônio de R$ 63.748,55.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#app #modoescuro #investimentos #dividendos #financaspessoais",
    "date": "2026-12-19"
   },
   {
    "slug": "2026-12-20-janeiro-no-mapa",
    "image": "2026-12-20-janeiro-no-mapa.png",
-   "caption": "Janeiro está chegando. Quem costuma pagar nesse mês?\n\nO Mapa de Dividendos do Virtus mostra, mês a mês, em quantos dos últimos 5 anos cada empresa do Ibovespa pagou proventos. Na imagem, o grupo Seguros, Holdings & B3, com a coluna de janeiro em destaque: ITSA4 e B3SA3 aparecem em verde-escuro, o \"quase sempre\" (4 ou 5 anos em 5).\n\nHistórico não garante pagamentos futuros.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#dividendos #calendariodedividendos #rendapassiva #b3 #acoes",
+   "caption": "Janeiro está chegando. Quem costuma pagar nesse mês?\n\nO Mapa de Dividendos do Virtus mostra, mês a mês, em quantos dos últimos 5 anos cada empresa do Ibovespa pagou proventos. Na imagem, o grupo Seguros, Holdings & B3, com a coluna de janeiro em destaque: ITSA4 e B3SA3 aparecem em verde-escuro, o \"quase sempre\" (4 ou 5 anos em 5).\n\nHistórico não garante pagamentos futuros.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nNão é recomendação de investimento.\n\n#dividendos #calendariodedividendos #rendapassiva #b3 #acoes",
    "date": "2026-12-20"
   },
   {
    "slug": "2026-12-21-watchlist-android",
    "image": "2026-12-21-watchlist-android.png",
-   "caption": "Nem todo ativo que você acompanha já está na carteira.\n\nNa Watchlist do app do Virtus, você segue ações brasileiras e americanas com cotação e variação do dia. Na imagem, 5 ativos monitorados, do VOO, cotado em dólar (US$ 662,91), ao CMIG4. Quando decidir comprar, um toque no ativo abre o registro da compra.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#watchlist #investimentos #acoes #bolsadevalores #b3",
+   "caption": "Nem todo ativo que você acompanha já está na carteira.\n\nNa Watchlist do app do Virtus, você segue ações brasileiras e americanas com cotação e variação do dia. Na imagem, 5 ativos monitorados, do VOO, cotado em dólar (US$ 662,91), ao CMIG4. Quando decidir comprar, um toque no ativo abre o registro da compra.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#watchlist #investimentos #acoes #bolsadevalores #b3",
    "date": "2026-12-21"
   },
   {
    "slug": "2026-12-22-retrospectiva",
    "image": "2026-12-22-retrospectiva.png",
-   "caption": "Fim de ano é hora de olhar para trás.\n\nNa aba Proventos, o Virtus resume a renda da carteira. Na imagem: R$ 24.153,05 recebidos desde a primeira compra, em 505 pagamentos; R$ 5.774,78 nos últimos 12 meses, média de R$ 481,23 por mês; o melhor mês em março de 2026, com R$ 944,95; e o MXRF11 como maior pagador do período.\n\nNo celular, direto pelo navegador.\n\nCrie sua conta gratuita — virtusapp.com.br, link na bio.\n\nDados de amostra. Não é recomendação de investimento.\n\n#rendapassiva #dividendos #proventos #retrospectiva #investimentos",
+   "caption": "Fim de ano é hora de olhar para trás.\n\nNa aba Proventos, o Virtus resume a renda da carteira. Na imagem: R$ 24.153,05 recebidos desde a primeira compra, em 505 pagamentos; R$ 5.774,78 nos últimos 12 meses, média de R$ 481,23 por mês; o melhor mês em março de 2026, com R$ 944,95; e o MXRF11 como maior pagador do período.\n\nNo celular, direto pelo navegador.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#rendapassiva #dividendos #proventos #retrospectiva #investimentos",
    "date": "2026-12-22"
   }
  ],
