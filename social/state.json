@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-12",
-  "lastSlug": "2026-12-11-radar-insiders",
-  "startedAt": "2026-12-13T01:28:01.246Z",
+  "lastRunDate": "2026-12-13",
+  "lastSlug": "2026-12-12-mapa-de-ativos",
+  "startedAt": "2026-12-14T01:17:45.602Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-12",
+  "attemptsDate": "2026-12-13",
   "missAlertDate": "2026-12-01"
  },
  "social_post_log": {
@@ -693,6 +693,15 @@
    "count": 1,
    "fb": "1337364702788353_122142397203469153",
    "ig": "17975056635198343"
+  },
+  "2026-12-12-mapa-de-ativos": {
+   "date": "2026-12-13",
+   "at": "2026-12-14T01:17:25.111Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-12-mapa-de-ativos.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122142666441469153",
+   "ig": "17870543337680592"
   }
  }
 }
