@@ -1,8 +1,8 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-14",
-  "lastSlug": "2026-12-13-metas",
+  "lastRunDate": "2026-12-16",
+  "lastSlug": "2026-12-15-planilha",
   "startedAt": "2026-12-14T23:04:18.608Z",
   "attempts": 0,
   "attemptsDate": "2026-12-14",
@@ -711,6 +711,15 @@
    "count": 1,
    "fb": "1337364702788353_122142871557469153",
    "ig": "17870517951678502"
+  },
+  "2026-12-15-planilha": {
+   "date": "2026-12-16",
+   "at": "2026-12-16T19:42:37.261Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-15-planilha.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122143319397469153",
+   "ig": "18123358772042885"
   }
  }
 }
