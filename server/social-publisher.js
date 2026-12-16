@@ -38,7 +38,7 @@ export function createPublisher({ loadData, saveData, env = process.env, log = c
   const TZ = env.SOCIAL_TZ || 'America/Sao_Paulo';
   const POST_HOUR = parseInt(env.SOCIAL_POST_HOUR || '18', 10);
   const WINDOW_HOURS = 6;        // GitHub delays schedules by hours: accept anything until local midnight
-  const ALERT_BEFORE_HOUR = 15;  // morning runs check yesterday; the day's first attempt is 15:37
+  const ALERT_BEFORE_HOUR = 15;  // morning runs check yesterday; afternoon runs wait for the window (wait-window.sh)
   const MANIFEST_URL = env.SOCIAL_MANIFEST_URL || '';
   const FB_PAGE_ID = env.FB_PAGE_ID || '';
   const FB_TOKEN = env.FB_PAGE_TOKEN || '';

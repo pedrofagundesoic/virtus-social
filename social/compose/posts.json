@@ -1282,8 +1282,7 @@
   "headline": "Seu patrimônio <em>em dólar</em>",
   "sub": "Real, dólar ou euro: cada compra e cada provento convertidos pela cotação da própria data.",
   "caption": "Quanto a sua carteira vale em dólar?\n\nNo app do Virtus, você escolhe a moeda base: real, dólar ou euro. O valor de hoje usa a PTAX do dia, e cada compra e cada provento, a PTAX da própria data.\n\nNa imagem: US$ 10.715,02 de patrimônio, US$ 12.152,96 aplicados e US$ 4.605,90 em proventos. Resultado de +26,07%, já com o efeito do câmbio.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Rentabilidade passada não garante rentabilidade futura. Não é recomendação de investimento.\n\n#dolar #patrimonio #investimentos #dividendos #cambio",
-  "big": true,
-  "aguarda_aprovacao": true
+  "big": true
  },
  {
   "slug": "2026-12-25-proventos-de-2027",
@@ -1299,8 +1298,7 @@
   "headline": "2027 já tem <em>proventos marcados</em>",
   "sub": "Pagamentos já anunciados, com data, tipo e a estimativa pela sua posição.",
   "caption": "O ano nem virou, e já tem provento com data marcada.\n\nNa aba Proventos, o Virtus lista os pagamentos anunciados e calcula quanto cabe à sua posição. Na imagem, alguns de 2027: ITSA4 em 4 de janeiro, EGIE3 em 12, TAEE11 em 27 (cerca de R$ 158,42), PETR4 em 22 de fevereiro e WEGE3 em 10 de março.\n\nBoas festas!\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nValores brutos, já anunciados pelas companhias. Dados de amostra. Não é recomendação de investimento.\n\n#proventos #dividendos #rendapassiva #jcp #b3",
-  "big": true,
-  "aguarda_aprovacao": true
+  "big": true
  },
  {
   "slug": "2026-12-26-calendario-resultados",
@@ -1314,8 +1312,7 @@
   "headline": "Quando sai <em>o próximo balanço?</em>",
   "sub": "As datas das empresas que você tem ou acompanha, numa lista só.",
   "caption": "Quando a empresa que você tem na carteira divulga o próximo balanço?\n\nO Virtus junta essas datas numa lista, com as empresas da sua carteira e da sua Watchlist. Na imagem, os resultados anuais de 2026: BBSE3 em 15 de fevereiro, EGIE3 em 18, CPLE3 e SAPR11 em 25, SUZB3 em 3 de março e CMIG4 em 18 de março de 2027.\n\nAs companhias podem alterar as datas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#balanco #resultados #acoes #investimentos #b3",
-  "big": true,
-  "aguarda_aprovacao": true
+  "big": true
  },
  {
   "slug": "2026-12-27-setores",
@@ -1331,8 +1328,7 @@
   "headline": "Sua carteira está <em>em quantos setores?</em>",
   "sub": "Quanto do seu dinheiro depende de cada setor da economia.",
   "caption": "Ter muitos ativos não é o mesmo que ter muitos setores.\n\nEm Análises, o app do Virtus mostra quanto da carteira está em cada setor. Na imagem, 7 setores: fundos imobiliários com 29,8%, energia com 26,3%, holdings com 12,3% e serviços financeiros com 11,3%.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#diversificacao #carteiradeinvestimentos #setores #acoes #fiis",
-  "big": true,
-  "aguarda_aprovacao": true
+  "big": true
  },
  {
   "slug": "2026-12-28-como-funciona-o-teste",
@@ -1349,8 +1345,7 @@
   "sub": "O que acontece hoje, durante o teste e depois dele.",
   "caption": "Como funciona o teste grátis do Virtus?\n\n1. Hoje: você cria a conta, escolhe o plano mensal e cadastra o cartão ou o Pix. Nada é cobrado.\n2. Durante 14 dias: usa todos os recursos. Se cancelar nesse período, não paga nada.\n3. Depois: a assinatura segue por R$ 9,90 por mês, e você cancela quando quiser. Como a cobrança é internacional, o seu banco pode somar impostos, como o IOF.\n\nvirtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#dividendos #investimentos #rendapassiva #carteiradeinvestimentos #proventos",
   "big": true,
-  "fine": "Teste válido para o plano mensal. Não é recomendação de investimento.",
-  "aguarda_aprovacao": true
+  "fine": "Teste válido para o plano mensal. Não é recomendação de investimento."
  },
  {
   "slug": "2026-12-29-safety-score",
@@ -1367,8 +1362,7 @@
   "sub": "Uma nota de 0 a 100 para a segurança do dividendo, aberta em quatro partes.",
   "caption": "Uma empresa pode pagar dividendos há anos e ainda assim ter pouca folga para continuar.\n\nO Safety score do Virtus vai de 0 a 100 e soma quatro partes: payout, histórico, crescimento e sanidade do yield. Na imagem, uma empresa com 14 anos seguidos pagando tira 100 em histórico, mas só 18 em payout, porque distribui cerca de 97% do lucro. Nota final: 56, média.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nÉ uma heurística com dados públicos, não uma previsão. Não é recomendação de investimento.\n\n#dividendos #payout #analisefundamentalista #acoes #rendapassiva",
   "big": true,
-  "fine": "Heurística do app com dados públicos. Não é recomendação de investimento.",
-  "aguarda_aprovacao": true
+  "fine": "Heurística do app com dados públicos. Não é recomendação de investimento."
  },
  {
   "slug": "2026-12-30-ir-do-ano",
@@ -1382,8 +1376,7 @@
   "headline": "O ano fecha, <em>a soma está pronta</em>",
   "sub": "Dividendos e JCP do ano separados, a partir dos seus lançamentos.",
   "caption": "O ano está acabando, e o que você recebeu em 2026 vai para a próxima declaração.\n\nO Virtus IR soma os proventos por tipo, porque dividendo e JCP entram em fichas diferentes. Na imagem: R$ 1.581,97 em dividendos e R$ 1.343,99 de JCP bruto no ano. Ele também acompanha os prejuízos a compensar.\n\nConfira sempre com o seu contador e com o programa oficial da Receita Federal.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#impostoderenda #irpf #dividendos #jcp #investimentos",
-  "big": true,
-  "aguarda_aprovacao": true
+  "big": true
  },
  {
   "slug": "2026-12-31-ferramentas",
@@ -1398,7 +1391,6 @@
   "sub": "Prováveis pagadores, mapa, ranking e radar de insiders, tudo no mesmo app.",
   "caption": "Quer entrar em 2027 entendendo melhor os seus dividendos?\n\nNa aba Análises do app do Virtus estão os Prováveis Pagadores do próximo mês, o Mapa de Dividendos, o Ranking de Proventos, com 30 anos de histórico, e o Radar de insiders, com dados da CVM.\n\nNos 14 dias de teste, você usa todas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nHistórico não garante pagamentos futuros. Não é recomendação de investimento.\n\n#dividendos #rendapassiva #investimentos #acoes #anonovo",
   "big": true,
-  "fine": "Não é recomendação de investimento.",
-  "aguarda_aprovacao": true
+  "fine": "Não é recomendação de investimento."
  }
 ]

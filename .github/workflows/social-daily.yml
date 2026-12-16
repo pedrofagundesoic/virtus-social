@@ -5,6 +5,10 @@ on:
     # O GitHub atrasa agendamentos em horas (02/11: 5h45) e às vezes os descarta. Por isso há tentativas antes da janela:
     # no horário fazem nada; atrasadas, caem nela. O script posta 1×/dia, só de 18:00 a 23:59 de America/Sao_Paulo.
     # Além disso, um agendador externo (cron-job.org) dispara este workflow com mode=tick na janela: ver social/AGENDADOR-EXTERNO.md.
+    # Desde 16/12, quem chega das 12:30 às 18:00 espera a janela (job wait), por isso há tentativas desde 12:47.
+    - cron: '47 15 * * *'  # 12:47 BRT
+    - cron: '47 16 * * *'  # 13:47 BRT
+    - cron: '47 17 * * *'  # 14:47 BRT
     - cron: '37 18 * * *'  # 15:37 BRT
     - cron: '37 19 * * *'  # 16:37 BRT
     - cron: '37 20 * * *'  # 17:37 BRT
@@ -22,14 +26,30 @@ on:
         default: force
 permissions:
   contents: write          # para commitar social/state.json
-concurrency: social-daily
 jobs:
+  # Fora do grupo de concorrência do post: enquanto este espera, um disparo manual publica normalmente.
+  wait:
+    if: ${{ vars.SOCIAL_ENABLED == 'true' && github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: wait for the posting window
+        env:
+          SOCIAL_TZ: ${{ vars.SOCIAL_TZ || 'America/Sao_Paulo' }}
+          SOCIAL_POST_HOUR: ${{ vars.SOCIAL_POST_HOUR || '18' }}
+        run: bash server/wait-window.sh
   post:
+    needs: wait
+    concurrency: social-daily   # um post por vez
     # Desarmado até a FASE 1: crie a Variable SOCIAL_ENABLED=true quando os Secrets do Meta existirem.
-    if: ${{ vars.SOCIAL_ENABLED == 'true' }}
+    # !cancelled(): roda também quando o wait é pulado (disparo manual) ou falha.
+    if: ${{ !cancelled() && vars.SOCIAL_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # state.json de agora, não o do início da execução (que pode ter esperado horas)
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - name: tick
