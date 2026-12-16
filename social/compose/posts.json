@@ -1151,13 +1151,13 @@
   "big": true
  },
  {
-  "slug": "2026-12-16-de-onde-vem-a-renda",
+  "slug": "2026-12-17-de-onde-vem-a-renda",
   "family": "life",
   "device": "inphoto",
   "platform": "web",
   "photo": "life-fluxo-renda",
   "photo_h": 1010,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "kicker": "FLUXO DE RENDA",
   "headline": "De onde vem <em>a sua renda</em>",
   "sub": "Dividendos, JCP e rendimentos de FIIs, e quem pagou cada parte nos últimos 12 meses.",
@@ -1165,7 +1165,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-17-uma-corretora-por-vez",
+  "slug": "2026-12-18-uma-corretora-por-vez",
   "family": "app",
   "variant": "phone",
   "platform": "android",
@@ -1173,7 +1173,7 @@
    "carteira-filtro-btg.png"
   ],
   "fade": 94,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "kicker": "FILTROS",
   "headline": "Uma corretora <em>de cada vez</em>",
   "sub": "Filtre as posições por corretora ou por classe e veja o subtotal na hora.",
@@ -1181,7 +1181,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-18-indicadores",
+  "slug": "2026-12-19-indicadores",
   "family": "app",
   "variant": "card",
   "platform": "web",
@@ -1189,7 +1189,7 @@
    "d760-taee11.png"
   ],
   "fade": 100,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "kicker": "INDICADORES",
   "headline": "Os números da empresa <em>ao lado da sua posição</em>",
   "sub": "P/L, P/VP, dividend yield e ROE na página de cada ação, com a conta explicada.",
@@ -1198,7 +1198,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-19-claro-ou-escuro",
+  "slug": "2026-12-20-claro-ou-escuro",
   "family": "app",
   "variant": "phones2",
   "platform": "android",
@@ -1207,7 +1207,7 @@
    "tema-escuro.png"
   ],
   "fade": 90,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "kicker": "APARÊNCIA",
   "headline": "Claro <em>ou escuro?</em>",
   "sub": "O app segue o tema do celular, ou você escolhe o seu em Conta.",
@@ -1215,7 +1215,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-20-janeiro-no-mapa",
+  "slug": "2026-12-21-janeiro-no-mapa",
   "family": "life",
   "device": "tabela",
   "platform": "web",
@@ -1230,7 +1230,7 @@
   ],
   "mark_label": "janeiro",
   "card_top": 820,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "kicker": "MAPA DE DIVIDENDOS",
   "headline": "Quem paga <em>em janeiro?</em>",
   "sub": "Empresa por empresa, os meses em que os proventos caíram nos últimos 5 anos.",
@@ -1239,7 +1239,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-21-watchlist-android",
+  "slug": "2026-12-22-watchlist-android",
   "family": "app",
   "variant": "phone",
   "platform": "android",
@@ -1247,7 +1247,7 @@
    "watchlist-android.png"
   ],
   "fade": 94,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "kicker": "WATCHLIST",
   "headline": "Acompanhe hoje, <em>registre quando comprar</em>",
   "sub": "Ações daqui e de fora acompanhadas sem comprar. Um toque registra a compra quando você decidir.",
@@ -1255,13 +1255,13 @@
   "big": true
  },
  {
-  "slug": "2026-12-22-retrospectiva",
+  "slug": "2026-12-23-retrospectiva",
   "family": "life",
   "device": "inphoto",
   "platform": "web",
   "photo": "life-retrospectiva",
   "photo_h": 1010,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "kicker": "RETROSPECTIVA",
   "headline": "A sua renda passiva <em>num resumo</em>",
   "sub": "Últimos 12 meses, total desde a primeira compra, melhor mês e maior pagador.",
@@ -1269,7 +1269,7 @@
   "big": true
  },
  {
-  "slug": "2026-12-23-patrimonio-em-dolar",
+  "slug": "2026-12-24-patrimonio-em-dolar",
   "family": "app",
   "variant": "card",
   "platform": "android",
@@ -1277,26 +1277,13 @@
    "patrimonio-dolar.png"
   ],
   "fade": 100,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "kicker": "MOEDA BASE",
   "headline": "Seu patrimônio <em>em dólar</em>",
   "sub": "Real, dólar ou euro: cada compra e cada provento convertidos pela cotação da própria data.",
   "caption": "Quanto a sua carteira vale em dólar?\n\nNo app do Virtus, você escolhe a moeda base: real, dólar ou euro. O valor de hoje usa a PTAX do dia, e cada compra e cada provento, a PTAX da própria data.\n\nNa imagem: US$ 10.715,02 de patrimônio, US$ 12.152,96 aplicados e US$ 4.605,90 em proventos. Resultado de +26,07%, já com o efeito do câmbio.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Rentabilidade passada não garante rentabilidade futura. Não é recomendação de investimento.\n\n#dolar #patrimonio #investimentos #dividendos #cambio",
-  "big": true
- },
- {
-  "slug": "2026-12-24-calendario-resultados",
-  "family": "life",
-  "device": "inphoto",
-  "platform": "web",
-  "photo": "life-resultados",
-  "photo_h": 1010,
-  "date": "2026-12-24",
-  "kicker": "CALENDÁRIO DE RESULTADOS",
-  "headline": "Quando sai <em>o próximo balanço?</em>",
-  "sub": "As datas das empresas que você tem ou acompanha, numa lista só.",
-  "caption": "Quando a empresa que você tem na carteira divulga o próximo balanço?\n\nO Virtus junta essas datas numa lista, com as empresas da sua carteira e da sua Watchlist. Na imagem, os resultados anuais de 2026: BBSE3 em 15 de fevereiro, EGIE3 em 18, CPLE3 e SAPR11 em 25, SUZB3 em 3 de março e CMIG4 em 18 de março de 2027.\n\nAs companhias podem alterar as datas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#balanco #resultados #acoes #investimentos #b3",
-  "big": true
+  "big": true,
+  "aguarda_aprovacao": true
  },
  {
   "slug": "2026-12-25-proventos-de-2027",
@@ -1312,10 +1299,26 @@
   "headline": "2027 já tem <em>proventos marcados</em>",
   "sub": "Pagamentos já anunciados, com data, tipo e a estimativa pela sua posição.",
   "caption": "O ano nem virou, e já tem provento com data marcada.\n\nNa aba Proventos, o Virtus lista os pagamentos anunciados e calcula quanto cabe à sua posição. Na imagem, alguns de 2027: ITSA4 em 4 de janeiro, EGIE3 em 12, TAEE11 em 27 (cerca de R$ 158,42), PETR4 em 22 de fevereiro e WEGE3 em 10 de março.\n\nBoas festas!\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nValores brutos, já anunciados pelas companhias. Dados de amostra. Não é recomendação de investimento.\n\n#proventos #dividendos #rendapassiva #jcp #b3",
-  "big": true
+  "big": true,
+  "aguarda_aprovacao": true
  },
  {
-  "slug": "2026-12-26-setores",
+  "slug": "2026-12-26-calendario-resultados",
+  "family": "life",
+  "device": "inphoto",
+  "platform": "web",
+  "photo": "life-resultados",
+  "photo_h": 1010,
+  "date": "2026-12-26",
+  "kicker": "CALENDÁRIO DE RESULTADOS",
+  "headline": "Quando sai <em>o próximo balanço?</em>",
+  "sub": "As datas das empresas que você tem ou acompanha, numa lista só.",
+  "caption": "Quando a empresa que você tem na carteira divulga o próximo balanço?\n\nO Virtus junta essas datas numa lista, com as empresas da sua carteira e da sua Watchlist. Na imagem, os resultados anuais de 2026: BBSE3 em 15 de fevereiro, EGIE3 em 18, CPLE3 e SAPR11 em 25, SUZB3 em 3 de março e CMIG4 em 18 de março de 2027.\n\nAs companhias podem alterar as datas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#balanco #resultados #acoes #investimentos #b3",
+  "big": true,
+  "aguarda_aprovacao": true
+ },
+ {
+  "slug": "2026-12-27-setores",
   "family": "app",
   "variant": "phone",
   "platform": "android",
@@ -1323,15 +1326,16 @@
    "setores.png"
   ],
   "fade": 94,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "kicker": "DISTRIBUIÇÃO POR SETOR",
   "headline": "Sua carteira está <em>em quantos setores?</em>",
   "sub": "Quanto do seu dinheiro depende de cada setor da economia.",
   "caption": "Ter muitos ativos não é o mesmo que ter muitos setores.\n\nEm Análises, o app do Virtus mostra quanto da carteira está em cada setor. Na imagem, 7 setores: fundos imobiliários com 29,8%, energia com 26,3%, holdings com 12,3% e serviços financeiros com 11,3%.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#diversificacao #carteiradeinvestimentos #setores #acoes #fiis",
-  "big": true
+  "big": true,
+  "aguarda_aprovacao": true
  },
  {
-  "slug": "2026-12-27-como-funciona-o-teste",
+  "slug": "2026-12-28-como-funciona-o-teste",
   "family": "app",
   "variant": "card",
   "platform": "web",
@@ -1339,16 +1343,17 @@
    "d760-como-funciona.png"
   ],
   "fade": 100,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "kicker": "TESTE GRÁTIS",
   "headline": "Como funcionam <em>os 14 dias grátis</em>",
   "sub": "O que acontece hoje, durante o teste e depois dele.",
   "caption": "Como funciona o teste grátis do Virtus?\n\n1. Hoje: você cria a conta, escolhe o plano mensal e cadastra o cartão ou o Pix. Nada é cobrado.\n2. Durante 14 dias: usa todos os recursos. Se cancelar nesse período, não paga nada.\n3. Depois: a assinatura segue por R$ 9,90 por mês, e você cancela quando quiser. Como a cobrança é internacional, o seu banco pode somar impostos, como o IOF.\n\nvirtusapp.com.br, link na bio.\n\nNão é recomendação de investimento.\n\n#dividendos #investimentos #rendapassiva #carteiradeinvestimentos #proventos",
   "big": true,
-  "fine": "Teste válido para o plano mensal. Não é recomendação de investimento."
+  "fine": "Teste válido para o plano mensal. Não é recomendação de investimento.",
+  "aguarda_aprovacao": true
  },
  {
-  "slug": "2026-12-28-safety-score",
+  "slug": "2026-12-29-safety-score",
   "family": "app",
   "variant": "card",
   "platform": "android",
@@ -1356,41 +1361,44 @@
    "safety-bbse3.png"
   ],
   "fade": 100,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "kicker": "SAFETY SCORE",
   "headline": "Pagar sempre <em>não é tudo</em>",
   "sub": "Uma nota de 0 a 100 para a segurança do dividendo, aberta em quatro partes.",
   "caption": "Uma empresa pode pagar dividendos há anos e ainda assim ter pouca folga para continuar.\n\nO Safety score do Virtus vai de 0 a 100 e soma quatro partes: payout, histórico, crescimento e sanidade do yield. Na imagem, uma empresa com 14 anos seguidos pagando tira 100 em histórico, mas só 18 em payout, porque distribui cerca de 97% do lucro. Nota final: 56, média.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nÉ uma heurística com dados públicos, não uma previsão. Não é recomendação de investimento.\n\n#dividendos #payout #analisefundamentalista #acoes #rendapassiva",
   "big": true,
-  "fine": "Heurística do app com dados públicos. Não é recomendação de investimento."
+  "fine": "Heurística do app com dados públicos. Não é recomendação de investimento.",
+  "aguarda_aprovacao": true
  },
  {
-  "slug": "2026-12-29-ir-do-ano",
+  "slug": "2026-12-30-ir-do-ano",
   "family": "life",
   "device": "inphoto",
   "platform": "web",
   "photo": "life-ir",
   "photo_h": 1010,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "kicker": "VIRTUS IR",
   "headline": "O ano fecha, <em>a soma está pronta</em>",
   "sub": "Dividendos e JCP do ano separados, a partir dos seus lançamentos.",
-  "caption": "Em dois dias o ano fecha, e o que você recebeu em 2026 vai para a próxima declaração.\n\nO Virtus IR soma os proventos por tipo, porque dividendo e JCP entram em fichas diferentes. Na imagem: R$ 1.581,97 em dividendos e R$ 1.343,99 de JCP bruto no ano. Ele também acompanha os prejuízos a compensar.\n\nConfira sempre com o seu contador e com o programa oficial da Receita Federal.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#impostoderenda #irpf #dividendos #jcp #investimentos",
-  "big": true
+  "caption": "O ano está acabando, e o que você recebeu em 2026 vai para a próxima declaração.\n\nO Virtus IR soma os proventos por tipo, porque dividendo e JCP entram em fichas diferentes. Na imagem: R$ 1.581,97 em dividendos e R$ 1.343,99 de JCP bruto no ano. Ele também acompanha os prejuízos a compensar.\n\nConfira sempre com o seu contador e com o programa oficial da Receita Federal.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#impostoderenda #irpf #dividendos #jcp #investimentos",
+  "big": true,
+  "aguarda_aprovacao": true
  },
  {
-  "slug": "2026-12-30-ferramentas",
+  "slug": "2026-12-31-ferramentas",
   "family": "life",
   "device": "inphoto",
   "platform": "android",
   "photo": "life-ferramentas",
   "photo_h": 1010,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "kicker": "ANÁLISES",
   "headline": "Ano novo, <em>análise completa</em>",
   "sub": "Prováveis pagadores, mapa, ranking e radar de insiders, tudo no mesmo app.",
   "caption": "Quer entrar em 2027 entendendo melhor os seus dividendos?\n\nNa aba Análises do app do Virtus estão os Prováveis Pagadores do próximo mês, o Mapa de Dividendos, o Ranking de Proventos, com 30 anos de histórico, e o Radar de insiders, com dados da CVM.\n\nNos 14 dias de teste, você usa todas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nHistórico não garante pagamentos futuros. Não é recomendação de investimento.\n\n#dividendos #rendapassiva #investimentos #acoes #anonovo",
   "big": true,
-  "fine": "Não é recomendação de investimento."
+  "fine": "Não é recomendação de investimento.",
+  "aguarda_aprovacao": true
  }
 ]

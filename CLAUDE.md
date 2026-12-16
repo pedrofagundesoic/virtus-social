@@ -18,7 +18,7 @@ Publisher = GitHub Actions (Opção B). Fila pública = GitHub Pages (`docs/soci
 - Screenshots reais do app (web via Playwright, Android via adb, iOS via prints das lojas). Nunca recriar telas em HTML.
 - Misturar famílias `app` e `life`; rodar plataforma (iPhone / Android / web); não repetir tema na mesma semana.
 - Fotos: só Unsplash License; registrar cada uma em `social/compose/photos/credits.json`.
-- Aprovação: o dono aprova cada lote de PNGs ANTES do `build.py --queue`.
+- Aprovação: o dono aprova cada lote de PNGs ANTES do `build.py --queue`. Lote novo entra no `posts.json` com `"aguarda_aprovacao": true` (o `--queue` pula); tirar a marca só depois do ok.
 
 ## Toda sessão, primeiro
 1. Ler `social/state.json` (depois de `git pull`).

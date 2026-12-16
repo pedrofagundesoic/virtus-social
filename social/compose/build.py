@@ -228,6 +228,9 @@ def published():
     except FileNotFoundError: return set()
 
 def queue(posts):
+    wait = [p['slug'] for p in posts if p.get('aguarda_aprovacao')]   # lote ainda não aprovado pelo dono: fora da fila
+    posts = [p for p in posts if not p.get('aguarda_aprovacao')]
+    if wait: print('fora da fila, aguardando aprovação:', ', '.join(wait))
     """Fila pública só com o que falta publicar: datados ainda não postados + todo o banco evergreen.
     posts.json continua com o histórico completo (é a memória). PNGs que saíram da fila são apagados de docs/social."""
     if not WEB: raise SystemExit(r'set SOCIAL_WEB_DIR (C:\dev\Virtus\docs\social)')
