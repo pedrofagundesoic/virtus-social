@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-18",
-  "lastSlug": "2026-12-18-uma-corretora-por-vez",
-  "startedAt": "2026-12-18T21:02:53.818Z",
+  "lastRunDate": "2026-12-19",
+  "lastSlug": "2026-12-19-indicadores",
+  "startedAt": "2026-12-19T21:02:52.792Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-18",
+  "attemptsDate": "2026-12-19",
   "missAlertDate": "2026-12-15"
  },
  "social_post_log": {
@@ -738,6 +738,15 @@
    "count": 1,
    "fb": "1337364702788353_122143793721469153",
    "ig": "18122531141084139"
+  },
+  "2026-12-19-indicadores": {
+   "date": "2026-12-19",
+   "at": "2026-12-19T21:02:35.349Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-19-indicadores.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122143994199469153",
+   "ig": "18019935485968537"
   }
  }
 }
