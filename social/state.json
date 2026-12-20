@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-19",
-  "lastSlug": "2026-12-19-indicadores",
-  "startedAt": "2026-12-19T21:02:52.792Z",
+  "lastRunDate": "2026-12-20",
+  "lastSlug": "2026-12-20-claro-ou-escuro",
+  "startedAt": "2026-12-20T21:02:00.308Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-19",
+  "attemptsDate": "2026-12-20",
   "missAlertDate": "2026-12-15"
  },
  "social_post_log": {
@@ -747,6 +747,15 @@
    "count": 1,
    "fb": "1337364702788353_122143994199469153",
    "ig": "18019935485968537"
+  },
+  "2026-12-20-claro-ou-escuro": {
+   "date": "2026-12-20",
+   "at": "2026-12-20T21:01:35.623Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-20-claro-ou-escuro.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122144208069469153",
+   "ig": "18120077921041680"
   }
  }
 }
