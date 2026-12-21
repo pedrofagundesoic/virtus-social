@@ -975,5 +975,96 @@
    2685,
    1180
   ]
+ },
+ "life-metas-2027": {
+  "photo": "AxFwaU9YUGU",
+  "shot": "m-metas.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    919,
+    279
+   ],
+   [
+    1268,
+    265
+   ],
+   [
+    1307,
+    988
+   ],
+   [
+    965,
+    1016
+   ]
+  ],
+  "crop": [
+   560,
+   126,
+   1660,
+   1154
+  ]
+ },
+ "life-home-android": {
+  "photo": "k5fmUv7gMzo",
+  "shot": "home-android.png",
+  "radius": 0.03,
+  "chroma": true,
+  "despill_mode": "clamp",
+  "quad": [
+   [
+    1941,
+    648
+   ],
+   [
+    2367,
+    910
+   ],
+   [
+    1789,
+    1828
+   ],
+   [
+    1370,
+    1563
+   ]
+  ],
+  "crop": [
+   1120,
+   540,
+   2620,
+   1940
+  ]
+ },
+ "life-diretoria-tablet": {
+  "photo": "Y0b4So4BBpE",
+  "shot": "t-diretoria-itsa4.png",
+  "radius": 0.02,
+  "quad": [
+   [
+    876,
+    1009
+   ],
+   [
+    2003,
+    386
+   ],
+   [
+    2468,
+    1233
+   ],
+   [
+    1374,
+    1905
+   ]
+  ],
+  "crop": [
+   750,
+   250,
+   2600,
+   1980
+  ]
  }
 }

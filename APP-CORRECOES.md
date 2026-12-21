@@ -2,9 +2,9 @@
 
 Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 e 13/10/2026; o texto completo de cada uma está no histórico do git).
 
-**Última verificação:** 14/12/2026.
+**Última verificação:** 21/12/2026.
 - **Web:** desktop 1440×900 e celular 390×844.
-- **Android:** **v1.5.8** (Galaxy S25).
+- **Android:** **v1.6.3** (Galaxy S25).
 - **Conta de testes:** 15 ativos em 4 corretoras, compras de 2022–2023.
 - **Fontes de conferência:** Yahoo Finance, Banco Central (séries 432, 433, 4389 e 13522), notícias do balanço 3T26 da Petrobras, resolvedores de DNS públicos e texto consolidado da Resolução CVM 20.
 
@@ -12,6 +12,7 @@ Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 
 1. **Seção 1:** o que falta corrigir.
 2. **Seção 2:** nova função proposta (movimentação de administradores).
 3. **Seções 3 e 4:** histórico, para não reabrir o que já foi resolvido ou descartado.
+4. **Seção 5:** guia de renda fixa para o desenvolvedor (cadastrar, editar, resgatar e precificar CDB, LCI, LCA, Tesouro e outros).
 
 ---
 
@@ -48,6 +49,17 @@ TAEE11 mostra "15 anos seguidos pagando", no app e no site. O histórico do Yaho
 - **Payout diferente:** o Safety score de TAEE11 mostra ≈62% no Android e ≈63% no site. A conta (DY × P/L) dá 62,9%, então o certo é 63%: o Android parece truncar em vez de arredondar.
 - **Próximos pagamentos no site:** o título diz "10 anunciados", mas a lista mostra 8 e não avisa que há mais. O Android resolve bem: "+ 4 pagamentos mais à frente".
 - **Para conferir:** em Nova aplicação, o Android mostrou só "+ Outra" em "Onde está esse ativo?", embora a conta tenha ativos em 4 instituições. Vi uma vez só; pode ter sido o carregamento.
+
+### 🟡 1.17 Snowflake dá zero quando falta dado (novo, 21/12)
+
+BBSE3 tira **0/6 em Saúde** com o texto "Sem dívida/PL e margem, não pontua". Ela é uma holding de seguros sem dívida relevante, e o zero por falta de dado derruba a nota total para 16/30, como se a empresa fosse frágil.
+
+**Sugestão:** quando faltar dado, mostrar "sem dado" e calcular a nota sobre as dimensões disponíveis (o Ranking de Proventos já faz isso: "pesos renormalizados quando falta dado").
+
+### ⚪ 1.18 Para conferir (21/12)
+
+- **Posições encerradas:** o Playbook do Android diz que o que foi vendido fica em "Posições encerradas, no fim da Carteira". Isso resolve o achado de 30/11 (item 1.13), mas a conta de amostra não tem posição encerrada para testar.
+- **Renda fixa:** ver a seção 5. Hoje a classe "Renda Fixa" usa o formulário de ações e não rende.
 
 ### 🟡 1.3 Titãs da Renda: pontos a completar (12/11; atualizado 16/11)
 
@@ -338,3 +350,138 @@ Esses números saem da API como ela respondeu em 28/10/2026 e podem mudar com re
 | Preço justo Bazin R$ 76,50 e Gordon R$ 67,54 (BBSE3, 28/10) | Batem com dividendos de 12 meses de ≈ R$ 4,59 por ação: 4,59 ÷ 6% e 4,59 × 1,03 ÷ (10% − 3%) |
 | "Sem negociações" em BBSE3 com vendas na lista (04/11) | As vendas são de mar/2026 ou antes, fora da janela de 6 meses por data de divulgação |
 | Proventos R$ 0,00 no período "Mês" (Android, 09/11) | Em novembro ainda não houve pagamento nessa carteira; os primeiros são em 12 e 16/11 |
+
+## 5. Guia de renda fixa (para o desenvolvedor)
+
+Escrito em 21/12/2026 a pedido do dono. Ensina o que o Virtus precisa para registrar, editar, resgatar e precificar ("cotizar") títulos de renda fixa: CDB, LCI, LCA, LC, CRI, CRA, debêntures e Tesouro Direto. Fundos de renda fixa ficam de fora: eles têm cota diária e come-cotas, e são outro projeto.
+
+### 5.1 O que o app faz hoje (verificado em 21/12)
+
+- **Classe "Renda Fixa" (site):** o formulário é o mesmo de ações: ticker, quantidade, cotação, data e taxas. Não há emissor, indexador, taxa contratada, vencimento nem liquidez. Na prática, um CDB entra como uma "ação" de preço fixo e nunca rende.
+- **Classe "Tesouro Direto" (site):** já tem a lista de títulos (Selic, Prefixado, Prefixado com Juros Semestrais e outros) e aceita quantidade fracionária, por exemplo 0,25. Não testei se o valor do título é atualizado todo dia pelo preço oficial.
+- **Não testado:** o cadastro de renda fixa no Android.
+
+### 5.2 Conceitos que o app precisa entender
+
+| Campo | O que é | Exemplo |
+|---|---|---|
+| Emissor | Quem deve o dinheiro. Para o FGC, o que conta é o conglomerado | Banco Inter |
+| Tipo | CDB, LC, LCI, LCA, CRI, CRA, debênture, Tesouro | CDB |
+| Indexador | Como o título rende | Pós (CDI ou Selic), Pré, IPCA+ |
+| Taxa | Percentual ou taxa contratada | 110% do CDI; 13% a.a.; IPCA + 6% a.a.; CDI + 1% a.a. |
+| Data da aplicação | Início da contagem | 02/01/2026 |
+| Vencimento | Quando o dinheiro volta | 02/01/2029 |
+| Liquidez | Diária, no vencimento ou após carência | Diária |
+| Carência | Data mínima para resgatar, se houver | — |
+| Juros periódicos | Se paga juros (cupom) antes do vencimento | Semestral |
+| Tributação | Tributado (IR regressivo) ou isento para pessoa física | LCI/LCA: isento |
+
+**Dias úteis:** quase toda a renda fixa conta o tempo em dias úteis, na base 252. É preciso o calendário de feriados nacionais da ANBIMA. Um atalho confiável é usar as datas da série diária do CDI no BCB (SGS 12): ela só tem dias úteis.
+
+### 5.3 Como calcular o valor de cada dia ("cotizar")
+
+Há duas formas de dar preço a um título:
+- **Na curva:** quanto vale se ficar até o vencimento, pela taxa contratada. É o padrão para CDB, LCI, LCA e LC, que não têm preço público.
+- **A mercado:** quanto alguém pagaria hoje. É o padrão do Tesouro Direto, que tem preço oficial diário.
+
+**Pós-fixado em % do CDI** (o caso mais comum):
+- Fator do dia: `1 + CDI_dia × percentual`. O CDI do dia é o valor da série SGS 12, em % ao dia, dividido por 100.
+- Valor: `V0 × produto dos fatores de cada dia útil`, da data da aplicação (inclusive) até a véspera da data de hoje.
+- **CDI + spread:** fator do dia `(1 + CDI_dia) × (1 + spread)^(1/252)`.
+- **Selic:** a mesma conta com a série SGS 11.
+
+**Prefixado:**
+- `V = V0 × (1 + taxa)^(DU/252)`, com DU = dias úteis desde a aplicação.
+
+**IPCA + taxa:**
+- `V = V0 × (IPCA acumulado no período) × (1 + taxa)^(DU/252)`.
+- O IPCA é mensal (SGS 433). Entre uma divulgação e outra, o mercado usa o pro rata por dias úteis e a projeção da ANBIMA para o mês corrente.
+- Cada emissor documenta sua defasagem (IPCA do mês anterior ou de dois meses antes). Na primeira versão, basta aplicar o IPCA mensal e o pro rata por dias úteis e avisar "valor estimado".
+
+**Tesouro Direto (a mercado):**
+- Usar o preço unitário (PU) oficial de cada dia, do Tesouro Transparente. O CSV público "PrecoTaxaTesouroDireto.csv" traz, para cada título, vencimento e dia, a taxa, o PU de compra e o PU de venda.
+- Valor da posição: `quantidade × PU de venda (resgate) do dia`.
+- Exemplo do arquivo: Tesouro Selic 2029, em 18/12/2026, PU de venda R$ 20.514,34.
+
+**Caso de teste com dados reais (BCB, SGS 12):**
+- **Aplicação:** R$ 10.000,00 em CDB de 100% do CDI, em 02/01/2026, com resgate em 18/12/2026.
+  - 240 dias úteis com rendimento (02/01 a 17/12).
+  - Fator 1,13520670; valor bruto **R$ 11.352,07**; rendimento R$ 1.352,07.
+  - 350 dias corridos: alíquota de 20%, IR de R$ 270,41, valor líquido **R$ 11.081,65**.
+- **Mesmo período, 110% do CDI:** bruto R$ 11.496,90.
+- **Mesmo período, prefixado de 13% a.a.:** bruto R$ 11.234,43.
+- Se o app chegar nesses valores, a conta está certa (diferenças de centavos vêm de arredondamento diário).
+
+### 5.4 Impostos e custos
+
+- **IR regressivo** (Lei 11.033/2004), sobre o rendimento, conforme os dias corridos desde a aplicação: até 180 dias, 22,5%; de 181 a 360, 20%; de 361 a 720, 17,5%; acima de 720, 15%. O banco ou a corretora retém na fonte no resgate, no vencimento ou no pagamento de juros.
+  - Vale para CDB, LC, Tesouro e debênture comum.
+  - Em dezembro de 2026, as fontes consultadas confirmam que a tabela segue em vigor: a alíquota única proposta pela MP 1.303/2025 não virou lei.
+- **Isentos de IR para pessoa física:** LCI, LCA, CRI, CRA e debêntures incentivadas.
+- **IOF regressivo** (Decreto 6.306/2007): só nos resgates feitos nos primeiros 30 dias. Começa em 96% do rendimento no 1º dia e zera no 30º, em uma tabela dia a dia que o app deve embutir.
+  - Incide antes do IR: o IR é calculado sobre o rendimento já sem o IOF.
+  - LCI e LCA não pagam IOF, porque já têm prazo mínimo maior que 30 dias.
+- **Tesouro Direto:**
+  - Taxa de custódia da B3 de 0,20% ao ano sobre o saldo, cobrada no resgate, no vencimento ou no pagamento de juros.
+  - O Tesouro Selic é isento até R$ 10 mil por CPF.
+  - Confirmar na tabela de tarifas da B3 antes de implementar; vi essa regra só em sites de terceiros.
+- **Taxa de corretora:** em geral zero na renda fixa bancária. Manter o campo "taxas" para quem tiver.
+
+O app deve mostrar sempre **bruto e líquido** e deixar claro que o líquido é estimado. O imposto de verdade é o que o banco retém.
+
+### 5.5 Regras que mudam o cadastro
+
+- **Prazo mínimo de LCI e LCA** (Resolução CMN 5.215, de 22/05/2025, que alterou a 5.119/2024; textos lidos no site do Banco Central):
+  - LCI: 36 meses se atualizada mensalmente por índice de preços; 6 meses nos demais casos.
+  - LCA: 12 meses se atualizada por índice de preços; 6 meses nos demais casos.
+  - O emissor não pode recomprar nem resgatar antes desse prazo.
+  - Consequência no app: avisar quando o vencimento digitado for menor que o prazo mínimo, e mostrar "resgate a partir de dd/mm/aaaa".
+- **FGC:** CDB, LC, LCI e LCA são garantidos até R$ 250 mil por CPF, por conglomerado, com teto de R$ 1 milhão a cada 4 anos. Tesouro, CRI, CRA e debêntures não têm FGC.
+  - Sugestão: um alerta "acima do limite do FGC neste emissor", no estilo dos alertas de concentração que o app já tem.
+  - Confirmar os valores no site do FGC antes de publicar o alerta.
+
+### 5.6 O que o usuário precisa conseguir fazer
+
+**Cadastrar (nova aplicação):**
+1. Escolher o tipo: CDB, LCI, LCA, LC, CRI, CRA, debênture ou Tesouro.
+2. Para títulos bancários e de crédito, preencher emissor, indexador, taxa, valor aplicado, data da aplicação, vencimento e liquidez. Os campos mudam conforme o indexador: "% do CDI" ou "CDI + %" para pós; "% a.a." para pré; "IPCA + % a.a." para inflação.
+3. Para Tesouro, escolher o título na lista e informar o valor ou a quantidade e a data. O app pode buscar o PU daquela data no CSV oficial e calcular sozinho o que falta.
+4. Cada aplicação é um registro próprio, mesmo que seja do mesmo papel, porque o prazo do IR conta por aplicação.
+
+**Editar:** corrigir taxa, datas, valor ou emissor e recalcular todo o histórico daquela aplicação. Avisar se a mudança afeta um resgate já registrado.
+
+**Resgatar:**
+- **Total:** encerra a aplicação. O valor sugerido é o líquido do dia, mas o usuário pode digitar o que caiu de fato, já que bancos arredondam.
+- **Parcial:** reduz o principal proporcionalmente.
+  - Para o Tesouro, usar a ordem de compra (a primeira compra sai primeira) para calcular o IR de cada parte.
+  - Para CDBs com várias aplicações, deixar o usuário escolher de qual aplicação sai, com a mais antiga como padrão.
+- **No vencimento:** o app encerra sozinho na data, com o valor da curva, e marca "aguardando confirmação" até o usuário conferir.
+
+**Juros periódicos (cupons):**
+- Títulos como Tesouro IPCA+ com Juros Semestrais, Tesouro Prefixado com Juros Semestrais e CDBs com juros mensais pagam renda antes do vencimento.
+- **No Virtus, isso é provento:** deve aparecer na agenda e no "Proventos recebidos", com IR retido. O Tesouro Renda+ e o Educa+, a partir da data de conversão, pagam parcelas mensais, que também entram como renda.
+- É o encaixe natural com o resto do app, que é sobre renda passiva.
+
+**Mostrar na carteira:**
+- Por aplicação: valor aplicado, valor bruto hoje, IR e IOF estimados, valor líquido, rentabilidade (em % e em % do CDI), vencimento, dias para o vencimento, liquidez e FGC.
+- Na distribuição: a classe Renda Fixa, com a quebra por indexador (Pós, Pré, IPCA+) e por emissor.
+
+### 5.7 Fontes de dados (todas públicas e gratuitas)
+
+| Dado | Fonte |
+|---|---|
+| CDI diário | BCB SGS 12 (api.bcb.gov.br) |
+| Selic diária | BCB SGS 11 |
+| IPCA mensal | BCB SGS 433 |
+| Preço e taxa do Tesouro | Tesouro Transparente, "PrecoTaxaTesouroDireto.csv" (atualização diária; testado em 21/12) |
+| Feriados (dias úteis) | ANBIMA, ou as próprias datas da série SGS 12 |
+| Projeção do IPCA do mês | ANBIMA (para o pro rata) |
+
+### 5.8 Critérios de aceite
+
+1. O CDB do caso de teste da seção 5.3 chega a R$ 11.352,07 brutos e R$ 11.081,65 líquidos.
+2. Um Tesouro Selic 2029 cadastrado mostra, em 18/12/2026, `quantidade × R$ 20.514,34`.
+3. Uma LCI pós-fixada com vencimento em menos de 6 meses gera aviso.
+4. Um resgate no 10º dia de um CDB mostra IOF de 66% do rendimento e IR sobre o restante.
+5. O cupom semestral de um Tesouro IPCA+ com Juros Semestrais aparece em Proventos na data de pagamento.
+6. O CSV de posições exporta a renda fixa com emissor, indexador, taxa, vencimento, bruto e líquido.

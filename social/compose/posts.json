@@ -1392,5 +1392,138 @@
   "caption": "Quer entrar em 2027 entendendo melhor os seus dividendos?\n\nNa aba Análises do app do Virtus estão os Prováveis Pagadores do próximo mês, o Mapa de Dividendos, o Ranking de Proventos, com 30 anos de histórico, e o Radar de insiders, com dados da CVM.\n\nNos 14 dias de teste, você usa todas.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nHistórico não garante pagamentos futuros. Não é recomendação de investimento.\n\n#dividendos #rendapassiva #investimentos #acoes #anonovo",
   "big": true,
   "fine": "Não é recomendação de investimento."
+ },
+ {
+  "slug": "2027-01-01-metas-2027",
+  "family": "life",
+  "device": "inphoto",
+  "platform": "web",
+  "photo": "life-metas-2027",
+  "photo_h": 1010,
+  "date": "2027-01-01",
+  "kicker": "METAS",
+  "headline": "Qual é a sua meta <em>para os próximos anos?</em>",
+  "sub": "Patrimônio e renda passiva, com o aporte mensal que falta para chegar lá.",
+  "caption": "Feliz 2027! Que tal colocar um número na meta?\n\nEm Metas, o Virtus acompanha uma meta de patrimônio e uma de renda passiva até a data que você escolher. Na imagem, 42% de R$ 150.000,00 em patrimônio e 45% de R$ 12.000,00 em proventos por ano, com prazo até dezembro de 2030: faltam R$ 1.808,67 de aporte por mês e R$ 137,33 a mais de renda mensal.\n\nA conta é conservadora: não considera valorização.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#metasfinanceiras #anonovo #rendapassiva #investimentos #dividendos",
+  "big": true,
+  "aguarda_aprovacao": true
+ },
+ {
+  "slug": "2027-01-02-proventos-proximos",
+  "family": "app",
+  "variant": "card",
+  "platform": "android",
+  "shots": [
+   "proventos-proximos.png"
+  ],
+  "fade": 100,
+  "date": "2027-01-02",
+  "kicker": "CARTEIRA",
+  "headline": "O próximo provento, <em>na própria posição</em>",
+  "sub": "Quando um ativo tem pagamento anunciado, a Carteira avisa em quantos dias e quanto deve cair.",
+  "caption": "Não precisa abrir a agenda para saber o que vem por aí.\n\nNa Carteira do app do Virtus, cada posição com pagamento anunciado mostra um aviso de proventos próximos. Na imagem, BTLG11: 25 cotas, preço médio de R$ 100,40, e R$ 20,25 previstos em 2 dias.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#proventos #fiis #rendapassiva #dividendos #investimentos",
+  "big": true,
+  "aguarda_aprovacao": true
+ },
+ {
+  "slug": "2027-01-03-carteira-x-ibovespa",
+  "family": "app",
+  "variant": "card",
+  "platform": "web",
+  "shots": [
+   "d540-carteira-ibov.png"
+  ],
+  "fade": 100,
+  "date": "2027-01-03",
+  "kicker": "VISÃO GERAL",
+  "headline": "Sua carteira <em>contra o Ibovespa</em>",
+  "sub": "Os últimos 12 meses lado a lado, dia a dia, logo na entrada do app.",
+  "caption": "A sua carteira andou mais ou menos que a bolsa?\n\nNa tela inicial do Virtus, o gráfico compara a carteira com o Ibovespa, ou com o CDI, nos últimos 12 meses. Na imagem, quase um empate: carteira com +5,61% e Ibovespa com +5,63%. Um toque no gráfico mostra cada dia.\n\nNo computador ou no celular, com a mesma conta.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Rentabilidade passada não garante rentabilidade futura. Não é recomendação de investimento.\n\n#ibovespa #rentabilidade #carteiradeinvestimentos #acoes #b3",
+  "big": true,
+  "aguarda_aprovacao": true
+ },
+ {
+  "slug": "2027-01-04-como-usar",
+  "family": "app",
+  "variant": "card",
+  "platform": "android",
+  "shots": [
+   "playbook.png"
+  ],
+  "fade": 100,
+  "date": "2027-01-04",
+  "kicker": "COMECE POR AQUI",
+  "headline": "Quatro passos <em>para começar</em>",
+  "sub": "Cadastrar, ajustar, receber proventos e acompanhar a rentabilidade.",
+  "caption": "Começou o teste agora? Este é o caminho.\n\n1. Cadastre seus ativos: corretora, ativo, quantidade, cotação e data da compra.\n2. Registre novos aportes, vendas e correções em Movimentações, dentro de cada ativo.\n3. Os proventos entram sozinhos, pelas cotas que você tinha na data-com.\n4. Acompanhe a rentabilidade em Análises.\n\nEsse passo a passo fica no próprio app, em Como usar o Virtus.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nNão é recomendação de investimento.\n\n#investimentos #dividendos #carteiradeinvestimentos #rendapassiva #organizacaofinanceira",
+  "big": true,
+  "aguarda_aprovacao": true,
+  "fine": "Não é recomendação de investimento."
+ },
+ {
+  "slug": "2027-01-05-diretoria",
+  "family": "life",
+  "device": "inphoto",
+  "platform": "web",
+  "photo": "life-diretoria-tablet",
+  "photo_h": 1010,
+  "date": "2027-01-05",
+  "kicker": "MOVIMENTAÇÃO DA DIRETORIA",
+  "headline": "Quem manda <em>comprou ou vendeu?</em>",
+  "sub": "As negociações dos administradores divulgadas à CVM, mês a mês, na página de cada ação.",
+  "caption": "Quem administra a empresa está comprando ou vendendo as próprias ações?\n\nNa página de cada ação, o Virtus mostra as negociações de administradores divulgadas à CVM. Na imagem, a ITSA4 nos últimos 6 meses: R$ 9,0 mi em compras e R$ 4,1 mi em vendas, com saldo de +R$ 4,9 mi, o que o app classifica como estável.\n\nMovimentação da diretoria é informação, não sinal de compra ou venda.\n\nNo computador, no tablet ou no celular.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nNão é recomendação de investimento.\n\n#cvm #insiders #acoes #investimentos #b3",
+  "big": true,
+  "aguarda_aprovacao": true,
+  "fine": "Dados públicos da CVM. Não é recomendação de investimento."
+ },
+ {
+  "slug": "2027-01-06-yield-on-cost",
+  "family": "app",
+  "variant": "card",
+  "platform": "android",
+  "shots": [
+   "yoc-bbse3.png"
+  ],
+  "fade": 100,
+  "date": "2027-01-06",
+  "kicker": "YIELD ON COST",
+  "headline": "O que a sua compra <em>rende hoje</em>",
+  "sub": "Proventos de 12 meses sobre o preço que você pagou, em cada posição.",
+  "caption": "O dividend yield olha o preço de hoje. O yield on cost olha o preço que você pagou.\n\nNa página de cada ativo, o app do Virtus mostra os dois lados da posição. Na imagem, BBSE3: preço médio de R$ 27,90, R$ 918,02 em proventos nos últimos 12 meses e yield on cost de 16,45%.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#yieldoncost #dividendos #proventos #rendapassiva #investimentos",
+  "big": true,
+  "aguarda_aprovacao": true
+ },
+ {
+  "slug": "2027-01-07-ranking",
+  "family": "app",
+  "variant": "card",
+  "platform": "web",
+  "shots": [
+   "d540-ranking.png"
+  ],
+  "fade": 100,
+  "date": "2027-01-07",
+  "kicker": "RANKING DE PROVENTOS",
+  "headline": "Quem paga <em>há mais tempo</em>",
+  "sub": "Uma nota de 0 a 100 para o histórico de proventos desde o Plano Real, corrigido pela inflação.",
+  "caption": "Pagar dividendo num ano é fácil. Difícil é pagar por décadas.\n\nO Ranking de Proventos do Virtus dá uma nota de 0 a 100 ao histórico de cada empresa desde o Plano Real, deflacionado pelo IPCA: consistência, crescimento real, resiliência em crises, regularidade e yield histórico. Na imagem, o topo da lista, com notas 88 e 86 e até 32 anos pagando.\n\nHistórico não garante pagamentos futuros.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nNão é recomendação de investimento.\n\n#dividendos #proventos #rendapassiva #acoes #b3",
+  "big": true,
+  "aguarda_aprovacao": true,
+  "fine": "Dados públicos da B3, BRAPI e BCB. Não é recomendação de investimento."
+ },
+ {
+  "slug": "2027-01-08-tela-inicial",
+  "family": "life",
+  "device": "inphoto",
+  "platform": "android",
+  "photo": "life-home-android",
+  "photo_h": 1010,
+  "date": "2027-01-08",
+  "kicker": "APP DO VIRTUS",
+  "headline": "A carteira inteira <em>na tela inicial</em>",
+  "sub": "Patrimônio, resultado, variação do dia e rentabilidade de 12 meses, num relance.",
+  "caption": "Abriu o app, já sabe como está a carteira.\n\nNa tela inicial do Virtus estão o patrimônio, o resultado desde a primeira compra, a variação do dia e a rentabilidade dos últimos 12 meses comparada ao CDI. Na imagem: R$ 63.183,80 de patrimônio, +42,41% de resultado e +5,61% em 12 meses.\n\nNo Android, no iPhone e no navegador.\n\nTeste grátis por 14 dias no plano mensal — virtusapp.com.br, link na bio. Cancele quando quiser.\n\nDados de amostra. Não é recomendação de investimento.\n\n#investimentos #app #carteiradeinvestimentos #dividendos #rendapassiva",
+  "big": true,
+  "aguarda_aprovacao": true
  }
 ]
