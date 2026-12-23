@@ -2,9 +2,9 @@
 
 Substitui `SUGESTOES-APP.md`, `-2`, `-3` e `-4` (rodadas de 24/09, 29/09, 07/10 e 13/10/2026; o texto completo de cada uma está no histórico do git).
 
-**Última verificação:** 21/12/2026.
+**Última verificação:** 23/12/2026.
 - **Web:** desktop 1440×900 e celular 390×844.
-- **Android:** **v1.6.3** (Galaxy S25).
+- **Android:** **v1.7.0** (Galaxy S25).
 - **Conta de testes:** 15 ativos em 4 corretoras, compras de 2022–2023.
 - **Fontes de conferência:** Yahoo Finance, Banco Central (séries 432, 433, 4389 e 13522), notícias do balanço 3T26 da Petrobras, resolvedores de DNS públicos e texto consolidado da Resolução CVM 20.
 
@@ -49,6 +49,35 @@ TAEE11 mostra "15 anos seguidos pagando", no app e no site. O histórico do Yaho
 - **Payout diferente:** o Safety score de TAEE11 mostra ≈62% no Android e ≈63% no site. A conta (DY × P/L) dá 62,9%, então o certo é 63%: o Android parece truncar em vez de arredondar.
 - **Próximos pagamentos no site:** o título diz "10 anunciados", mas a lista mostra 8 e não avisa que há mais. O Android resolve bem: "+ 4 pagamentos mais à frente".
 - **Para conferir:** em Nova aplicação, o Android mostrou só "+ Outra" em "Onde está esse ativo?", embora a conta tenha ativos em 4 instituições. Vi uma vez só; pode ter sido o carregamento.
+
+### 🔴 1.19 Tesouro Direto: quantidade arredondada e preço inventado (novo, 23/12)
+
+**Teste:** Tesouro Selic 2029, R$ 5.000,00 em 02/01/2026, pelo formulário de renda fixa do site.
+
+**O que o app gravou:** "0,28 × R$ 17.857,14". Ele arredondou a quantidade para 0,28 e calculou o preço que fecha R$ 5.000 (R$ 5.000 ÷ 0,28).
+
+**O correto:** pelo preço oficial de 02/01/2026 (Tesouro Transparente, PU de compra R$ 18.067,30), R$ 5.000 compram 0,2767 título. Na prática, o Tesouro negocia de 0,01 em 0,01: são 0,27 título, custando R$ 4.878,17.
+
+**Efeito:** a posição aparecia com R$ 5.749,74 e +15,0%. Corrigida à mão para 0,27 × R$ 18.067,30, mostra R$ 5.544,39 e +13,66%. Os dois valores conferem com o PU de venda de 22/12 (R$ 20.534,79).
+
+**Sugestão:** buscar o PU do dia da aplicação e calcular `quantidade = valor ÷ PU`. Arredondar **para baixo** em 0,01 e mostrar "você comprou 0,27 título por R$ 4.878,17". Nunca alterar o preço para fechar o valor digitado.
+
+### 🔴 1.20 LCI, LCA, CRI e CRA emitidas a partir de 2027 pagam 5% de IR (novo, 23/12)
+
+A **Lei 15.588/2026** (sancionada em 15/12/2026, segundo a imprensa; não consegui abrir o texto no site do Planalto) cria IR de 5% sobre o rendimento de LCI, LCA, CRI, CRA e LIG **emitidas a partir de 01/01/2027**, retido na fonte e sem tabela regressiva. As emitidas até 31/12/2026 continuam isentas.
+
+**No app hoje:** a LCI de teste (aplicação em 02/01/2026) aparece corretamente como isenta. Não há, porém, campo de **data de emissão**, só "data da aplicação". Toda LCI cadastrada a partir de janeiro vai aparecer como isenta, e isso estará errado.
+
+**Sugestão:**
+- Para LCI, LCA, CRI e CRA, perguntar a data de emissão. Na falta dela, assumir a data da aplicação.
+- Aplicar 5% sobre o rendimento quando a emissão for de 2027 em diante.
+- No detalhe, mostrar "IR de 5% (Lei 15.588/2026)" ou "Isenta (emitida até 2026)".
+- Conferir o texto final no Diário Oficial antes de implementar: as fontes divergem entre "emitidas" e "emitidas e integralizadas" até 31/12/2026.
+
+### 🟡 1.21 Renda fixa: o que falta (23/12)
+
+- **Tesouro Reserva** não está na lista de títulos do app.
+- **Resgate e vencimento:** não testei "Registrar resgate", que já aparece na tela.
 
 ### 🟡 1.17 Snowflake dá zero quando falta dado (novo, 21/12)
 
@@ -355,6 +384,14 @@ Esses números saem da API como ela respondeu em 28/10/2026 e podem mudar com re
 
 Escrito em 21/12/2026 a pedido do dono. Ensina o que o Virtus precisa para registrar, editar, resgatar e precificar ("cotizar") títulos de renda fixa: CDB, LCI, LCA, LC, CRI, CRA, debêntures e Tesouro Direto. Fundos de renda fixa ficam de fora: eles têm cota diária e come-cotas, e são outro projeto.
 
+### 5.0 Atualização de 23/12 (Android 1.7.0)
+
+O app já implementou boa parte deste guia: formulário próprio de renda fixa, oito tipos de título, seis indexadores, emissor com aviso do FGC, liquidez, juros periódicos, bruto, IR estimado e líquido, rentabilidade em % do CDI e distribuição por instituição e por emissor.
+- **Teste com CDB de 97% e LCI de 85% do CDI** (R$ 10.000 cada, de 02/01/2026 a 23/12/2026): valores idênticos ao cálculo com a série oficial do CDI.
+  - CDB: bruto de R$ 11.325,69 e líquido de R$ 11.060,56, com IR de 20%.
+  - LCI: R$ 11.152,65.
+- **Problemas:** o Tesouro (item 1.19) e a regra de 5% para LCI e LCA de 2027 (item 1.20).
+
 ### 5.1 O que o app faz hoje (verificado em 21/12)
 
 - **Classe "Renda Fixa" (site):** o formulário é o mesmo de ações: ticker, quantidade, cotação, data e taxas. Não há emissor, indexador, taxa contratada, vencimento nem liquidez. Na prática, um CDB entra como uma "ação" de preço fixo e nunca rende.
@@ -417,7 +454,7 @@ Há duas formas de dar preço a um título:
 - **IR regressivo** (Lei 11.033/2004), sobre o rendimento, conforme os dias corridos desde a aplicação: até 180 dias, 22,5%; de 181 a 360, 20%; de 361 a 720, 17,5%; acima de 720, 15%. O banco ou a corretora retém na fonte no resgate, no vencimento ou no pagamento de juros.
   - Vale para CDB, LC, Tesouro e debênture comum.
   - Em dezembro de 2026, as fontes consultadas confirmam que a tabela segue em vigor: a alíquota única proposta pela MP 1.303/2025 não virou lei.
-- **Isentos de IR para pessoa física:** LCI, LCA, CRI, CRA e debêntures incentivadas.
+- **Isentos de IR para pessoa física:** debêntures incentivadas. LCI, LCA, CRI e CRA só se **emitidas até 31/12/2026**. As emitidas a partir de 2027 pagam 5% de IR sobre o rendimento, retido na fonte e sem tabela regressiva (Lei 15.588/2026; ver item 1.20). O app precisa da data de emissão desses títulos.
 - **IOF regressivo** (Decreto 6.306/2007): só nos resgates feitos nos primeiros 30 dias. Começa em 96% do rendimento no 1º dia e zera no 30º, em uma tabela dia a dia que o app deve embutir.
   - Incide antes do IR: o IR é calculado sobre o rendimento já sem o IOF.
   - LCI e LCA não pagam IOF, porque já têm prazo mínimo maior que 30 dias.
