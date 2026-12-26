@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-25",
-  "lastSlug": "2026-12-25-proventos-de-2027",
-  "startedAt": "2026-12-25T21:07:49.308Z",
+  "lastRunDate": "2026-12-26",
+  "lastSlug": "2026-12-26-calendario-resultados",
+  "startedAt": "2026-12-26T21:07:02.388Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-25",
+  "attemptsDate": "2026-12-26",
   "missAlertDate": "2026-12-15"
  },
  "social_post_log": {
@@ -801,6 +801,15 @@
    "count": 1,
    "fb": "1337364702788353_122145331365469153",
    "ig": "18125149370468180"
+  },
+  "2026-12-26-calendario-resultados": {
+   "date": "2026-12-26",
+   "at": "2026-12-26T21:06:44.030Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-26-calendario-resultados.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122145561945469153",
+   "ig": "18137625232702960"
   }
  }
 }
