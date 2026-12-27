@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-26",
-  "lastSlug": "2026-12-26-calendario-resultados",
-  "startedAt": "2026-12-26T21:07:02.388Z",
+  "lastRunDate": "2026-12-27",
+  "lastSlug": "2026-12-27-setores",
+  "startedAt": "2026-12-27T21:02:20.243Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-26",
+  "attemptsDate": "2026-12-27",
   "missAlertDate": "2026-12-15"
  },
  "social_post_log": {
@@ -810,6 +810,15 @@
    "count": 1,
    "fb": "1337364702788353_122145561945469153",
    "ig": "18137625232702960"
+  },
+  "2026-12-27-setores": {
+   "date": "2026-12-27",
+   "at": "2026-12-27T21:02:01.101Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2026-12-27-setores.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122145799005469153",
+   "ig": "18002785224056592"
   }
  }
 }
