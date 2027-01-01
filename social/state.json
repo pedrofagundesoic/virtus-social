@@ -1,11 +1,11 @@
 {
  "social_state": {
   "emptyNoticeDate": "2026-09-24",
-  "lastRunDate": "2026-12-31",
-  "lastSlug": "2026-12-31-ferramentas",
-  "startedAt": "2026-12-31T21:01:41.414Z",
+  "lastRunDate": "2027-01-01",
+  "lastSlug": "2027-01-01-metas-2027",
+  "startedAt": "2027-01-01T21:00:48.661Z",
   "attempts": 0,
-  "attemptsDate": "2026-12-31",
+  "attemptsDate": "2027-01-01",
   "missAlertDate": "2026-12-15"
  },
  "social_post_log": {
@@ -855,6 +855,15 @@
    "count": 1,
    "fb": "1337364702788353_122146858941469153",
    "ig": "17909776200611913"
+  },
+  "2027-01-01-metas-2027": {
+   "date": "2027-01-01",
+   "at": "2027-01-01T21:00:30.998Z",
+   "image": "https://pedrofagundesoic.github.io/virtus-social/social/2027-01-01-metas-2027.png",
+   "kind": "queue",
+   "count": 1,
+   "fb": "1337364702788353_122147085831469153",
+   "ig": "17969659815240489"
   }
  }
 }
